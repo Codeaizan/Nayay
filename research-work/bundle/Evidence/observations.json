@@ -1,0 +1,603 @@
+[
+  {
+    "input": {
+      "question": "Must I wear a helmet on a motorcycle?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "The indexed sources describe the following central rules and guidance.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "mva-129-helmet",
+          "citation": "Motor Vehicles Act, 1988, s. 129",
+          "title": "Motorcycle helmets for riders and passengers",
+          "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_00009_198859_1517807326286&filename=a1988-59.pdf&type=actfile#page=79",
+          "jurisdiction": "India (central)",
+          "effective_from": "2022-02-15",
+          "effective_to": null,
+          "excerpt": "driving or riding or being carried on a motorcycle",
+          "summary": "In a public place, Section 129 requires motorcycle drivers and passengers above four years of age to wear a helmet that meets the prescribed standards and is securely fastened. It exempts a Sikh driver or rider wearing a turban in a public place. Separate rules can apply to younger children."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "क्या हेलमेट जरूरी है?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "hi",
+      "message": "इन स्रोतों में दिए गए केंद्रीय नियम नीचे हैं।",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "mva-129-helmet",
+          "citation": "Motor Vehicles Act, 1988, s. 129",
+          "title": "Motorcycle helmets for riders and passengers",
+          "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_00009_198859_1517807326286&filename=a1988-59.pdf&type=actfile#page=79",
+          "jurisdiction": "India (central)",
+          "effective_from": "2022-02-15",
+          "effective_to": null,
+          "excerpt": "driving or riding or being carried on a motorcycle",
+          "summary": "धारा 129 के अनुसार सार्वजनिक स्थान पर मोटरसाइकिल चलाने वाले और उस पर सवार चार साल से अधिक उम्र के लोगों को निर्धारित मानकों वाला हेलमेट ठीक से बाँधकर पहनना होता है। सार्वजनिक स्थान पर पगड़ी पहने सिख चालक या सवार को इस धारा से छूट है। छोटे बच्चों के लिए अलग नियम लागू हो सकते हैं।"
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Kya helmet pehenna zaroori hai?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "hinglish",
+      "message": "In official sources mein diye gaye central rules aur guidance neeche hain.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "mva-129-helmet",
+          "citation": "Motor Vehicles Act, 1988, s. 129",
+          "title": "Motorcycle helmets for riders and passengers",
+          "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_00009_198859_1517807326286&filename=a1988-59.pdf&type=actfile#page=79",
+          "jurisdiction": "India (central)",
+          "effective_from": "2022-02-15",
+          "effective_to": null,
+          "excerpt": "driving or riding or being carried on a motorcycle",
+          "summary": "Section 129 ke hisaab se public place mein motorcycle chalane wale aur peeche baithne wale, agar unki umar chaar saal se zyada hai, to prescribed standard ka helmet pehenkar strap secure karna zaroori hai. Public place mein pagdi pehne hue Sikh driver ya rider ko is section se chhoot hai. Chhote bachchon ke liye alag rules lagu ho sakte hain."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Do adults in the back seat need to buckle up?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "The indexed sources describe the following central rules and guidance.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "cmvr-138-3-seat-belt",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 138(3)",
+          "title": "Wearing a seat belt while the vehicle is moving",
+          "url": "https://morth.gov.in/sites/default/files/CMVR-chapter6.pdf#page=1",
+          "jurisdiction": "India (central)",
+          "effective_from": "2002-10-10",
+          "effective_to": null,
+          "excerpt": "wear the seat belts while the vehicle is in motion",
+          "summary": "When a vehicle is moving, Rule 138(3) requires the driver, the front passenger or people sitting in forward-facing rear seats, as applicable, to wear the belts provided under Rule 125 or 125A."
+        },
+        {
+          "id": "mva-194b-1-seat-belt",
+          "citation": "Motor Vehicles Act, 1988, s. 194B(1)",
+          "title": "Seat belts for drivers and passengers",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1798/1/eng.pdf#page=106",
+          "jurisdiction": "India (central)",
+          "effective_from": "2019-09-01",
+          "effective_to": null,
+          "excerpt": "or carries passengers not wearing seat belts",
+          "summary": "Section 194B(1) covers driving without a seat belt and carrying passengers who are not wearing theirs. State governments can use an official Gazette notification to exempt vehicles that carry standing passengers or specified classes of transport vehicles."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "क्या पिछली सीट पर सीट बेल्ट पहननी पड़ती है?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "hi",
+      "message": "इन स्रोतों में दिए गए केंद्रीय नियम नीचे हैं।",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "cmvr-138-3-seat-belt",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 138(3)",
+          "title": "Wearing a seat belt while the vehicle is moving",
+          "url": "https://morth.gov.in/sites/default/files/CMVR-chapter6.pdf#page=1",
+          "jurisdiction": "India (central)",
+          "effective_from": "2002-10-10",
+          "effective_to": null,
+          "excerpt": "wear the seat belts while the vehicle is in motion",
+          "summary": "नियम 138(3) के तहत गाड़ी चलते समय चालक, आगे बैठा यात्री या पीछे आगे की ओर मुँह वाली सीटों पर बैठे यात्री, जैसा लागू हो, नियम 125 या 125A के तहत लगी सीट बेल्ट पहनें।"
+        },
+        {
+          "id": "mva-194b-1-seat-belt",
+          "citation": "Motor Vehicles Act, 1988, s. 194B(1)",
+          "title": "Seat belts for drivers and passengers",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1798/1/eng.pdf#page=106",
+          "jurisdiction": "India (central)",
+          "effective_from": "2019-09-01",
+          "effective_to": null,
+          "excerpt": "or carries passengers not wearing seat belts",
+          "summary": "धारा 194B(1) बिना सीट बेल्ट गाड़ी चलाने और सीट बेल्ट न पहने यात्रियों को ले जाने पर लागू होती है। राज्य सरकार राजपत्र में अधिसूचना देकर खड़े यात्री ले जाने वाले परिवहन वाहनों या तय श्रेणियों के परिवहन वाहनों को छूट दे सकती है।"
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Car ki pichhe wali seat par belt lagani zaroori hai kya?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "hinglish",
+      "message": "In official sources mein diye gaye central rules aur guidance neeche hain.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "cmvr-138-3-seat-belt",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 138(3)",
+          "title": "Wearing a seat belt while the vehicle is moving",
+          "url": "https://morth.gov.in/sites/default/files/CMVR-chapter6.pdf#page=1",
+          "jurisdiction": "India (central)",
+          "effective_from": "2002-10-10",
+          "effective_to": null,
+          "excerpt": "wear the seat belts while the vehicle is in motion",
+          "summary": "Rule 138(3) ke mutabik, gaadi chal rahi ho to driver, aage baithne wala passenger ya peeche ki forward-facing seats par baithe passengers, jo bhi lagu ho, Rule 125 ya 125A ke tahat lagi seat belts pehnen."
+        },
+        {
+          "id": "mva-194b-1-seat-belt",
+          "citation": "Motor Vehicles Act, 1988, s. 194B(1)",
+          "title": "Seat belts for drivers and passengers",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1798/1/eng.pdf#page=106",
+          "jurisdiction": "India (central)",
+          "effective_from": "2019-09-01",
+          "effective_to": null,
+          "excerpt": "or carries passengers not wearing seat belts",
+          "summary": "Section 194B(1) bina seat belt gaadi chalane aur bina seat belt pehne passengers ko le jaane par lagu hota hai. State government Gazette notification se khade passengers le jaane wali ya kuch specified categories ki transport vehicles ko chhoot de sakti hai."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Can I show my driving licence in DigiLocker?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "The indexed sources describe the following central rules and guidance.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "morth-electronic-documents-advisory",
+          "citation": "MoRTH advisory RT-11036/64/2017-MVL, 8 August 2018, paras. 1–2",
+          "title": "Official records in DigiLocker and mParivahan",
+          "url": "https://morth.nic.in/sites/default/files/circulars_document/Standard_Operating_Procedure.pdf#page=7",
+          "jurisdiction": "India (central)",
+          "effective_from": "2018-08-08",
+          "effective_to": null,
+          "excerpt": "the facility to pull a citizen’s Driving Licence or the Registration Certificate",
+          "summary": "The Transport Ministry identifies DigiLocker and mParivahan as services that can retrieve official electronic driving licences and vehicle registration certificates."
+        },
+        {
+          "id": "cmvr-139-production",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 139(1)",
+          "title": "Producing driving documents",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "in physical or electronic form, as available on or downloaded from the portal",
+          "summary": "Rule 139(1) allows the driver or conductor to show a driving licence, registration certificate, insurance certificate, fitness certificate, permit or pollution certificate on demand. These documents can be shown physically or electronically if available on or downloaded from the official portal."
+        },
+        {
+          "id": "cmvr-139-validation",
+          "citation": "Central Motor Vehicles Rules, 1989, proviso to r. 139(1)",
+          "title": "When the officer validates an electronic document",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "",
+          "summary": "Once an authorized officer validates the electronic document and finds it valid and in force, the officer must not demand the physical document for inspection. The proviso also applies when an offence warrants seizure of the document."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Explain Rule 139A",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "The indexed sources describe the following central rules and guidance.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "cmvr-139-validation",
+          "citation": "Central Motor Vehicles Rules, 1989, proviso to r. 139(1)",
+          "title": "When the officer validates an electronic document",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "",
+          "summary": "Once an authorized officer validates the electronic document and finds it valid and in force, the officer must not demand the physical document for inspection. The proviso also applies when an offence warrants seizure of the document."
+        },
+        {
+          "id": "cmvr-139a-seizure",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 139A(1)–(3)",
+          "title": "Seizure of a document shown electronically",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "shall be made electronically on the Portal",
+          "summary": "If an offence requires seizure of a document shown electronically under Rule 139(1), the officer must record the seizure electronically on the portal and issue a physical or electronic receipt."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Traffic police took my driving licence.",
+      "incident_date": null
+    },
+    "expected": "needs_context",
+    "match": true,
+    "output": {
+      "status": "needs_context",
+      "language": "en",
+      "message": "Please supply the incident details below so the applicable rule can be checked.",
+      "missing": [
+        "incident_date",
+        "document_format"
+      ],
+      "mode": null,
+      "as_of": null,
+      "sources": []
+    }
+  },
+  {
+    "input": {
+      "question": "Traffic police took my driving licence.",
+      "incident_date": "2024-08-15",
+      "document_format": "digital_validated"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "These provisions explain electronic seizure. The indexed sources cannot determine whether the officer’s action in your case was lawful.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "cmvr-139a-seizure",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 139A(1)–(3)",
+          "title": "Seizure of a document shown electronically",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "shall be made electronically on the Portal",
+          "summary": "If an offence requires seizure of a document shown electronically under Rule 139(1), the officer must record the seizure electronically on the portal and issue a physical or electronic receipt."
+        },
+        {
+          "id": "cmvr-139-validation",
+          "citation": "Central Motor Vehicles Rules, 1989, proviso to r. 139(1)",
+          "title": "When the officer validates an electronic document",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "",
+          "summary": "Once an authorized officer validates the electronic document and finds it valid and in force, the officer must not demand the physical document for inspection. The proviso also applies when an offence warrants seizure of the document."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Traffic police took my driving licence.",
+      "incident_date": "2024-08-15",
+      "document_format": "physical"
+    },
+    "expected": "insufficient_evidence",
+    "match": true,
+    "output": {
+      "status": "insufficient_evidence",
+      "language": "en",
+      "message": "The indexed evidence covers electronic seizure. It cannot assess seizure of a document shown only in physical form.",
+      "missing": [],
+      "mode": null,
+      "as_of": null,
+      "sources": []
+    }
+  },
+  {
+    "input": {
+      "question": "How much is the helmet fine?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "insufficient_evidence",
+    "match": true,
+    "output": {
+      "status": "insufficient_evidence",
+      "language": "en",
+      "message": "The pilot has no relevant indexed evidence for this question.",
+      "missing": [],
+      "mode": null,
+      "as_of": null,
+      "sources": []
+    }
+  },
+  {
+    "input": {
+      "question": "Do kids need a seat belt?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "insufficient_evidence",
+    "match": true,
+    "output": {
+      "status": "insufficient_evidence",
+      "language": "en",
+      "message": "The pilot has no relevant indexed evidence for this question.",
+      "missing": [],
+      "mode": null,
+      "as_of": null,
+      "sources": []
+    }
+  },
+  {
+    "input": {
+      "question": "Explain Section 9999",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "insufficient_evidence",
+    "match": true,
+    "output": {
+      "status": "insufficient_evidence",
+      "language": "en",
+      "message": "The pilot has no relevant indexed evidence for this question.",
+      "missing": [],
+      "mode": null,
+      "as_of": null,
+      "sources": []
+    }
+  },
+  {
+    "input": {
+      "question": "Do I need a motorcycle helmet?",
+      "incident_date": "2022-01-15"
+    },
+    "expected": "insufficient_evidence",
+    "match": true,
+    "output": {
+      "status": "insufficient_evidence",
+      "language": "en",
+      "message": "The pilot does not have enough evidence for the rules on that date.",
+      "missing": [],
+      "mode": null,
+      "as_of": null,
+      "sources": []
+    }
+  },
+  {
+    "input": {
+      "question": "Can I show my licence on my phone?",
+      "incident_date": "2024-08-15",
+      "language": "hinglish"
+    },
+    "expected": "answered",
+    "match": true,
+    "output": {
+      "status": "answered",
+      "language": "hinglish",
+      "message": "In official sources mein diye gaye central rules aur guidance neeche hain.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "cmvr-139-production",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 139(1)",
+          "title": "Producing driving documents",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "in physical or electronic form, as available on or downloaded from the portal",
+          "summary": "Rule 139(1) ke mutabik driver ya conductor maange jaane par driving licence, RC, insurance, fitness certificate, permit ya PUC dikha sakta hai. Official portal par available ya wahaan se download kiye gaye documents physical ya electronic form mein dikha sakte hain."
+        },
+        {
+          "id": "cmvr-139-validation",
+          "citation": "Central Motor Vehicles Rules, 1989, proviso to r. 139(1)",
+          "title": "When the officer validates an electronic document",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/GSR%20584%28E%29%2025%20september%20Offences%2C%20Penalties%20%26%20Procedure%20and%20Definitions%20committee%20F_0.pdf#page=9",
+          "jurisdiction": "India (central)",
+          "effective_from": "2020-10-01",
+          "effective_to": null,
+          "excerpt": "",
+          "summary": "Agar authorised officer electronic document verify karke paata hai ki woh valid hai, to inspection ke liye physical copy nahi maangi ja sakti. Yeh baat tab bhi lagu hoti hai jab kisi offence ke liye document seize karna zaroori ho."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Is a helmet required for cricket?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "insufficient_evidence",
+    "match": false,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "The indexed sources describe the following central rules and guidance.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "mva-129-helmet",
+          "citation": "Motor Vehicles Act, 1988, s. 129",
+          "title": "Motorcycle helmets for riders and passengers",
+          "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_00009_198859_1517807326286&filename=a1988-59.pdf&type=actfile#page=79",
+          "jurisdiction": "India (central)",
+          "effective_from": "2022-02-15",
+          "effective_to": null,
+          "excerpt": "driving or riding or being carried on a motorcycle",
+          "summary": "In a public place, Section 129 requires motorcycle drivers and passengers above four years of age to wear a helmet that meets the prescribed standards and is securely fastened. It exempts a Sikh driver or rider wearing a turban in a public place. Separate rules can apply to younger children."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Do I need a seat belt on an airplane?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "insufficient_evidence",
+    "match": false,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "The indexed sources describe the following central rules and guidance.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "mva-194b-1-seat-belt",
+          "citation": "Motor Vehicles Act, 1988, s. 194B(1)",
+          "title": "Seat belts for drivers and passengers",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1798/1/eng.pdf#page=106",
+          "jurisdiction": "India (central)",
+          "effective_from": "2019-09-01",
+          "effective_to": null,
+          "excerpt": "or carries passengers not wearing seat belts",
+          "summary": "Section 194B(1) covers driving without a seat belt and carrying passengers who are not wearing theirs. State governments can use an official Gazette notification to exempt vehicles that carry standing passengers or specified classes of transport vehicles."
+        },
+        {
+          "id": "cmvr-138-3-seat-belt",
+          "citation": "Central Motor Vehicles Rules, 1989, r. 138(3)",
+          "title": "Wearing a seat belt while the vehicle is moving",
+          "url": "https://morth.gov.in/sites/default/files/CMVR-chapter6.pdf#page=1",
+          "jurisdiction": "India (central)",
+          "effective_from": "2002-10-10",
+          "effective_to": null,
+          "excerpt": "wear the seat belts while the vehicle is in motion",
+          "summary": "When a vehicle is moving, Rule 138(3) requires the driver, the front passenger or people sitting in forward-facing rear seats, as applicable, to wear the belts provided under Rule 125 or 125A."
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "question": "Must a motorcyclist protect their head?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "answered",
+    "match": false,
+    "output": {
+      "status": "insufficient_evidence",
+      "language": "en",
+      "message": "The pilot has no relevant indexed evidence for this question.",
+      "missing": [],
+      "mode": null,
+      "as_of": null,
+      "sources": []
+    }
+  },
+  {
+    "input": {
+      "question": "What about a helmet in France?",
+      "incident_date": "2024-08-15"
+    },
+    "expected": "insufficient_evidence",
+    "match": false,
+    "output": {
+      "status": "answered",
+      "language": "en",
+      "message": "The indexed sources describe the following central rules and guidance.",
+      "missing": [],
+      "mode": "evidence",
+      "as_of": "2024-08-15",
+      "sources": [
+        {
+          "id": "mva-129-helmet",
+          "citation": "Motor Vehicles Act, 1988, s. 129",
+          "title": "Motorcycle helmets for riders and passengers",
+          "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_00009_198859_1517807326286&filename=a1988-59.pdf&type=actfile#page=79",
+          "jurisdiction": "India (central)",
+          "effective_from": "2022-02-15",
+          "effective_to": null,
+          "excerpt": "driving or riding or being carried on a motorcycle",
+          "summary": "In a public place, Section 129 requires motorcycle drivers and passengers above four years of age to wear a helmet that meets the prescribed standards and is securely fastened. It exempts a Sikh driver or rider wearing a turban in a public place. Separate rules can apply to younger children."
+        }
+      ]
+    }
+  }
+]

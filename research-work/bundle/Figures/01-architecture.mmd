@@ -1,0 +1,17 @@
+flowchart TB
+N0["Browser<br/>React Ask workspace"]
+N1["Next.js proxy<br/>POST /api/ask"]
+N2["FastAPI service<br/>POST /ask on 8000"]
+N3["Evidence planner<br/>Language, scope and date"]
+N4["Chroma + MiniLM<br/>Local cosine search"]
+N5["Corpus loader<br/>JSON files and index setup"]
+N6["Source records<br/>Nine multilingual passages"]
+N7["Optional Ollama<br/>Qwen3 8B on 11434"]
+N0 -->|Question down, result back| N1
+N1 -->|Validated at API boundary| N2
+N2 -->|Plan and assemble| N3
+N3 -->|Filter and rank IDs| N4
+N6 -->|Load at startup| N5
+N5 -->|Build or reuse index| N4
+N5 -->|In-memory records| N2
+N2 -->|Optional ordering| N7

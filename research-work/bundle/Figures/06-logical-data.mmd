@@ -1,0 +1,41 @@
+erDiagram
+    PASSAGE ||--|| INDEX_ENTRY : indexed_as
+    QUERY ||--|| RESULT : yields
+    RESULT }o--o{ PASSAGE : cites
+    PASSAGE {
+        string id PK
+        string citation
+        string title
+        string url
+        string excerpt
+        string jurisdiction
+        date effective_from
+        date effective_to
+        string search_terms
+        string en
+        string hi
+        string hinglish
+    }
+    INDEX_ENTRY {
+        string id PK
+        string document
+        vector embedding
+        string jurisdiction
+        int effective_from
+        int effective_to
+    }
+    QUERY {
+        string question
+        string language
+        date incident_date
+        string document_format
+    }
+    RESULT {
+        string status
+        string language
+        string message
+        list missing
+        string mode
+        date as_of
+        list sources
+    }

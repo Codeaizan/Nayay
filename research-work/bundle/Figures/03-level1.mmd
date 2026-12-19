@@ -1,0 +1,22 @@
+flowchart TB
+N0["Reader<br/>External participant"]
+N1["1   Interpret request<br/>Validate, normalize, plan"]
+N2["2   Find evidence<br/>Check dates and rank IDs"]
+N3["3   Assemble result<br/>Validate optional ordering"]
+N4["4   Present outcome<br/>Return status and sources"]
+N5["Maintainer<br/>Offline editorial role"]
+N6["D1   Corpus<br/>JSON records"]
+N7["5   Prepare index<br/>Load records and embed"]
+N8["D2   Chroma<br/>Vectors and metadata"]
+N9["Reader<br/>Same participant"]
+N0 -->|Question and context| N1
+N1 -->|Plan or early outcome| N2
+N2 -->|Ranked IDs and records or early outcome| N3
+N3 -->|Localized result| N4
+N4 -->|Response or clarification| N9
+N5 -->|Curated records| N6
+N6 -->|Text, dates and citations| N7
+N7 -->|Vectors and fields| N8
+N7 -->|Loaded records| N2
+N2 -->|Query and filters| N8
+N8 -->|Query and filters Ranked IDs back| N2

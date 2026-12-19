@@ -1,0 +1,14 @@
+Sentinel AI | Faculty review draft
+
+Use Sentinel.pdf as the typeset reference. Both the compiled IEEEtran conference PDF and the Word rendering were inspected and run to eight pages here. Word pagination can vary with fonts and printer settings. The editable Word version uses plain-text equations and numbered citations. Transfer the title, author block, sections and references into the venue's Word template using its styles. Keep table captions above and figure captions below. Check equation symbols and update numbering after edits.
+
+For LaTeX, upload Sentinel.tex and fig1.pdf through fig7.pdf together to Overleaf or compile twice with pdfLaTeX and IEEEtran installed. The bibliography is embedded. Tectonic was used for the supplied PDF. PNG copies are included for Word.
+
+Consistency checks
+Mahizhan B (231191101096) and Manuvanth S (231191101099) match the supplied details. The affiliation is reproduced as supplied. No additional authors are listed.
+The abstract contains 190 whitespace-delimited words. Sections I–XII, figures 1–7, tables I–V, equations 1–10 and Algorithm 1 are present.
+All 20 references were matched to Crossref publication records and cited in order. Sources.txt lists their DOI links. The ACCV 2016 chapter appeared in 2017. HOTA uses its 2021 journal issue year.
+ByteTrack and YOLOv7 are proposed baselines. No project performance or field benefit has been established.
+
+Before submission
+Confirm actual implementation status and institutional wording. Document data permissions, site splits, annotation agreement, event counts, camera-hours, hardware, versions, thresholds and review criteria. Populate Table V from held-out runs, including uncertainty and failure cases. Revise the abstract, discussion and conclusion to reflect the evidence. Check the chosen venue's anonymity, registration-number, disclosure and page-limit requirements.

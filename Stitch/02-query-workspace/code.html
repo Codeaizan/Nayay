@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary": "#006a63", "on-primary-fixed": "#021c3a", "on-secondary-container": "#006f67", "on-tertiary": "#ffffff", "surface-bright": "#f7f9fc", "surface-container-highest": "#e0e3e6", "outline": "#74777e", "tertiary-container": "#3e2500", "surface": "#f7f9fc", "error": "#ba1a1a", "inverse-primary": "#b2c7ee", "surface-container-low": "#f2f4f7", "primary-fixed": "#d5e3ff", "on-tertiary-container": "#c6841d", "on-background": "#191c1e", "inverse-on-surface": "#eff1f4", "secondary-fixed-dim": "#80d5cb", "surface-tint": "#4a5f81", "on-error": "#ffffff", "tertiary-fixed-dim": "#ffb959", "surface-dim": "#d8dadd", "on-secondary": "#ffffff", "background": "#f7f9fc", "tertiary": "#221300", "primary-fixed-dim": "#b2c7ee", "surface-container": "#eceef1", "on-surface": "#191c1e", "surface-container-high": "#e6e8eb", "on-primary": "#ffffff", "on-error-container": "#93000a", "secondary-container": "#99efe5", "error-container": "#ffdad6", "on-surface-variant": "#44474e", "on-tertiary-fixed": "#2a1800", "on-primary-container": "#7d93b7", "on-primary-fixed-variant": "#324768", "on-secondary-fixed": "#00201d", "surface-variant": "#e0e3e6", "surface-container-lowest": "#ffffff", "secondary-fixed": "#9cf2e8", "on-secondary-fixed-variant": "#00504a", "on-tertiary-fixed-variant": "#643f00", "tertiary-fixed": "#ffddb6", "primary-container": "#142b4a", "inverse-surface": "#2d3133", "primary": "#001632", "outline-variant": "#c4c6ce" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-lg": "1.5rem", "margin": "2.5rem", "margin-mobile": "1rem", "space-md": "1rem", "space-xl": "2rem", "space-sm": "0.5rem", "space-2xl": "3rem", "gutter-mobile": "1rem", "gutter": "1.5rem" }, "fontFamily": { "headline-lg-mobile": [ "Plus Jakarta Sans" ], "body-sm": [ "Inter" ], "headline-lg": [ "Plus Jakarta Sans" ], "headline-xl": [ "Plus Jakarta Sans" ], "label-sm": [ "Inter" ], "statutory-body": [ "\"Source Serif 4\"" ], "headline-md": [ "Plus Jakarta Sans" ], "body-lg": [ "Inter" ], "citation-code": [ "JetBrains Mono" ], "headline-xl-mobile": [ "Plus Jakarta Sans" ], "label-md": [ "Inter" ], "body-md": [ "Inter" ], "headline-sm": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-lg-mobile": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "headline-xl": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "statutory-body": [ "15px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400" } ], "headline-md": [ "22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-lg": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ], "citation-code": [ "12px", { "lineHeight": "16px", "fontWeight": "500" } ], "headline-xl-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "label-md": [ "13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" } ], "body-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "headline-sm": [ "18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between overflow-hidden"><div class="flex flex-col h-full"><div class="px-space-md py-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-secondary-fixed text-[22px]">balance</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">NyayaGuide</span><span class="font-citation-code text-citation-code text-on-surface-variant font-medium">Research Studio</span></div></div><button aria-label="Collapse sidebar" class="p-space-xs text-on-surface-variant hover:text-on-surface rounded-lg hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">dock_to_left</span></button></div><div class="px-space-md pb-space-md"><a class="w-full flex items-center justify-center gap-space-sm bg-secondary text-on-secondary px-space-md py-space-sm rounded-lg font-label-md text-label-md transition-colors hover:bg-on-secondary-container shadow-[0_1px_3px_rgba(20,43,74,0.04)]" data-path="legal-workspace" href="#"><span class="material-symbols-outlined text-[18px]">add</span><span>New Legal Question</span></a></div><div class="flex-1 overflow-y-auto px-space-md space-y-space-md"><div class="space-y-space-xs"><div class="flex items-center justify-between px-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Recent Queries</span><span class="font-citation-code text-citation-code text-on-surface-variant">Active</span></div><nav class="space-y-space-xs flex flex-col" data-active-classes="bg-surface-container text-on-surface font-semibold rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm truncate" data-path="driving-licence-requirements" href="#"><span class="material-symbols-outlined text-secondary text-[18px]">chat_bubble</span><span class="truncate">Driving licence requirements</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm truncate" data-path="understanding-section-177" href="#"><span class="material-symbols-outlined text-secondary text-[18px]">chat_bubble</span><span class="truncate">Understanding Section 177</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm truncate" data-path="seat-belt-requirements" href="#"><span class="material-symbols-outlined text-secondary text-[18px]">chat_bubble</span><span class="truncate">Seat belt requirements</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm truncate" data-path="tenant-security-deposit-dispute" href="#"><span class="material-symbols-outlined text-secondary text-[18px]">chat_bubble</span><span class="truncate">Tenant security deposit dispute</span></a></nav></div><div class="space-y-space-xs"><div class="px-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Statutory Reference</span></div><nav class="space-y-space-xs flex flex-col" data-active-classes="bg-surface-container text-on-surface font-semibold rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="central-acts-library" href="#"><span class="material-symbols-outlined text-outline text-[18px]">menu_book</span><span>Bharatiya Nyaya Sanhita</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="motor-vehicles-act-index" href="#"><span class="material-symbols-outlined text-outline text-[18px]">gavel</span><span>Motor Vehicles Act 1988</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="constitution-articles-index" href="#"><span class="material-symbols-outlined text-outline text-[18px]">assured_workload</span><span>Constitution of India</span></a></nav></div></div><div class="p-space-md space-y-space-sm bg-surface-container-low"><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_1px_3px_rgba(20,43,74,0.04)]"><div class="flex items-center gap-space-xs mb-space-xs"><span class="material-symbols-outlined text-on-tertiary-container text-[16px]">support_agent</span><span class="font-label-sm text-label-sm font-semibold text-tertiary-container">NALSA Legal Aid Helpline</span></div><div class="flex items-center justify-between"><span class="font-headline-sm text-headline-sm text-primary font-bold">15100</span><span class="font-label-sm text-label-sm text-secondary font-medium px-space-xs py-0.5 rounded bg-secondary-container">Toll-Free 24x7</span></div></div><div class="flex flex-col space-y-space-xs pt-space-xs"><a class="flex items-center gap-space-sm font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="help-faq" href="#"><span class="material-symbols-outlined text-[16px]">help</span><span>Help &amp; FAQ</span></a><a class="flex items-center gap-space-sm font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-nyayaguide" href="#"><span class="material-symbols-outlined text-[16px]">info</span><span>About NyayaGuide</span></a><a class="flex items-center gap-space-sm font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="statutory-disclaimer" href="#"><span class="material-symbols-outlined text-[16px]">verified_user</span><span>Disclaimer &amp; Ethics</span></a></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface"><span class="font-semibold text-primary">Ask NyayaGuide</span><span class="text-outline">/</span><span class="text-on-surface-variant">Citizen Legal Research Studio</span></div><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container font-citation-code text-citation-code text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-secondary"></span><span>Repository Sync Active: Central &amp; State Acts 2025</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center bg-surface-container-low rounded-lg px-space-sm py-1"><span class="material-symbols-outlined text-on-surface-variant text-[18px] mr-space-xs">translate</span><select class="bg-transparent font-label-md text-label-md text-on-surface font-medium focus:outline-none cursor-pointer"><option value="en">English (EN)</option><option value="hi">हिन्दी (Hindi)</option><option value="bn">বাংলা (Bengali)</option><option value="ta">தமிழ் (Tamil)</option><option value="te">తెలుగు (Telugu)</option><option value="mr">मराठी (Marathi)</option></select></div><div class="h-6 w-px bg-surface-container-highest"></div><div class="flex items-center gap-space-sm"><div class="hidden sm:flex flex-col text-right"><span class="font-label-md text-label-md font-semibold text-on-surface">Citizen Session</span><span class="font-citation-code text-citation-code text-secondary">Verified Public Mode</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-16 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- Top Spatial Anchor & Editorial Context -->
+<div class="w-full px-space-lg lg:px-margin pt-space-lg pb-space-md">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high text-primary font-citation-code text-citation-code mb-space-sm shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span>Deterministic Statutory Grounding • Zero-Hallucination Safe Mode • 22 Recognized Languages</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight">Ask NyayaGuide</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1">Ask questions about Indian laws in everyday language.</p>
+</div>
+<!-- Live Engine Integrity Metadata Pill -->
+<div class="flex items-center gap-space-sm self-start md:self-auto bg-surface-container-lowest px-space-md py-space-xs rounded-xl shadow-sm">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Statutory Ledger</span>
+<span class="font-citation-code text-citation-code text-secondary font-medium">BNS &amp; Central Acts 2025 Sync</span>
+</div>
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline Context Filtering Bar (Non-intrusive metadata context) -->
+<div class="w-full px-space-lg lg:px-margin mb-space-lg">
+<div class="max-w-7xl mx-auto bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center gap-space-xs text-primary font-label-md text-label-md mr-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">tune</span>
+<span class="font-semibold">Optional Legal Context:</span>
+</div>
+<!-- State / UT Selector -->
+<div class="relative inline-flex items-center">
+<select class="bg-surface-container-low text-on-surface font-label-md text-label-md pl-space-sm pr-7 py-1.5 rounded-lg appearance-none cursor-pointer focus:outline-none focus:bg-surface-container transition-colors" id="stateSelect">
+<option value="all">All India / Central Enactments</option>
+<option selected="" value="karnataka">Karnataka (State Amendments)</option>
+<option value="maharashtra">Maharashtra</option>
+<option value="delhi">Delhi NCT</option>
+<option value="tamilnadu">Tamil Nadu</option>
+<option value="up">Uttar Pradesh</option>
+<option value="wb">West Bengal</option>
+</select>
+<span class="material-symbols-outlined absolute right-1.5 pointer-events-none text-on-surface-variant text-[16px]">expand_more</span>
+</div>
+<!-- Timeline / Relevant Incident Date -->
+<div class="relative inline-flex items-center">
+<select class="bg-surface-container-low text-on-surface font-label-md text-label-md pl-space-sm pr-7 py-1.5 rounded-lg appearance-none cursor-pointer focus:outline-none focus:bg-surface-container transition-colors" id="dateSelect">
+<option selected="" value="current">Current Law (2024–2025 Enacted)</option>
+<option value="post-bns">Post-BNS Enactment (1 July 2024)</option>
+<option value="pre-bns">Prior Code (IPC / CrPC Reference)</option>
+<option value="custom">Custom Date / Past Incident...</option>
+</select>
+<span class="material-symbols-outlined absolute right-1.5 pointer-events-none text-on-surface-variant text-[16px]">calendar_today</span>
+</div>
+<!-- Legal Domain Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto py-1">
+<button class="px-space-sm py-1 rounded-full font-label-sm text-label-sm bg-primary text-on-primary font-medium transition-all" data-domain="all">All Acts</button>
+<button class="px-space-sm py-1 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-medium" data-domain="traffic">Motor Vehicles</button>
+<button class="px-space-sm py-1 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-medium" data-domain="consumer">Consumer Rights</button>
+<button class="px-space-sm py-1 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-medium" data-domain="tenancy">Tenancy &amp; Rent</button>
+<button class="px-space-sm py-1 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-medium" data-domain="criminal">Criminal &amp; BNS</button>
+</div>
+</div>
+<!-- Privacy Assurance Tag -->
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span class="font-medium">No Aadhaar, phone numbers, or identity tokens recorded</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Workspace Content Canvas -->
+<div class="w-full px-space-lg lg:px-margin flex-1 pb-44">
+<div class="max-w-7xl mx-auto space-y-space-xl">
+<!-- Section A: Guidance & Common Legal Scenario Starters -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm relative overflow-hidden">
+<!-- Abstract Radiant Motif -->
+<div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-gradient-to-br from-secondary-fixed/30 to-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="relative z-10">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shadow-inner">
+<span class="material-symbols-outlined text-[28px] text-secondary">account_balance</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight">What would you like to understand today?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Select a common civic scenario or describe any legal situation in your own words below.</p>
+</div>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant self-start sm:self-center px-space-sm py-1 bg-surface-container-low rounded-lg">Instant Codex Lookup</span>
+</div>
+<!-- 4 Curated Category Scenario Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1 -->
+<button class="group text-left p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container hover:shadow-md transition-all duration-200 flex flex-col justify-between" onclick="populatePrompt('What does a legal section mean in an FIR or police summon, and how do compoundable offences work?')" type="button">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary mb-space-sm shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px] text-secondary">menu_book</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Decode a Legal Section</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Break down summons, FIR clauses, compoundable vs non-compoundable definitions in simple words.</p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-secondary font-label-sm text-label-sm font-semibold">
+<span>Explore terms</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</button>
+<!-- Card 2 -->
+<button class="group text-left p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container hover:shadow-md transition-all duration-200 flex flex-col justify-between ring-2 ring-secondary/20" onclick="populatePrompt('Can a traffic police officer seize my original physical driving licence for a minor helmet or signal violation in Bengaluru, or is DigiLocker valid?')" type="button">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary mb-space-sm shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px] text-secondary">id_card</span>
+</div>
+<div class="flex items-center gap-space-xs mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Required Driving Documents</h3>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-secondary-container text-on-secondary-container uppercase">Demo Active</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">DigiLocker and mParivahan acceptance rules under Rule 139 CMVR, physical seizure thresholds.</p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-secondary font-label-sm text-label-sm font-semibold">
+<span>Inspect precedents</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</button>
+<!-- Card 3 -->
+<button class="group text-left p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container hover:shadow-md transition-all duration-200 flex flex-col justify-between" onclick="populatePrompt('Explain Section 177 general penalties and e-challan dispute timelines in simplified language.')" type="button">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary mb-space-sm shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px] text-secondary">traffic</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Explain a Traffic Rule</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fine revisions under 2019 MVA amendment, Lok Adalat payment windows, and challan contesting steps.</p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-secondary font-label-sm text-label-sm font-semibold">
+<span>View fines index</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</button>
+<!-- Card 4 -->
+<button class="group text-left p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container hover:shadow-md transition-all duration-200 flex flex-col justify-between" onclick="populatePrompt('What are my legal rights if a landlord refuses to refund my security deposit after tenancy vacation in India?')" type="button">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary mb-space-sm shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px] text-secondary">shield</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Know Your Legal Rights</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Police questioning protections, tenant deposit return obligations, and consumer dispute filings.</p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-secondary font-label-sm text-label-sm font-semibold">
+<span>Check rights index</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</button>
+</div>
+</div>
+</section>
+<!-- Section B: Active Interactive Legal Conversation Stage -->
+<section class="space-y-space-lg">
+<!-- Conversation Thread Marker -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-headline-sm text-headline-sm text-primary">Active Research Dossier</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant bg-surface-container px-space-xs py-0.5 rounded">CASE-REF: MV-2025-BLR</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">print</span>
+<span>Export Citations</span>
+</button>
+<button class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">share</span>
+<span>Share Link</span>
+</button>
+</div>
+</div>
+<!-- Citizen Query Message Card -->
+<div class="flex justify-end">
+<div class="w-full lg:max-w-3xl bg-primary text-on-primary rounded-2xl rounded-tr-sm p-space-lg shadow-md space-y-space-sm">
+<div class="flex items-center justify-between text-primary-fixed font-citation-code text-citation-code pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">person</span>
+<span class="font-semibold">Citizen Legal Inquiry</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span>Jurisdiction: Karnataka</span>
+<span>•</span>
+<span>Just Now</span>
+</div>
+</div>
+<p class="font-body-lg text-body-lg text-white font-medium leading-relaxed">
+              "Can a traffic police officer seize my original physical driving licence for a minor helmet or signal violation in Bengaluru, or is DigiLocker valid?"
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-space-xs font-citation-code text-[11px] text-primary-fixed">
+<span class="bg-primary-container px-space-sm py-0.5 rounded-md">#Rule139CMVR</span>
+<span class="bg-primary-container px-space-sm py-0.5 rounded-md">#DigiLockerValidity</span>
+<span class="bg-primary-container px-space-sm py-0.5 rounded-md">#Sec130MotorVehiclesAct</span>
+<span class="bg-primary-container px-space-sm py-0.5 rounded-md">#BengaluruTrafficPolice</span>
+</div>
+</div>
+</div>
+<!-- Multi-Stage AI Statutory Grounding Execution Stream -->
+<div class="w-full lg:max-w-3xl bg-surface-container-low rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] animate-spin">refresh</span>
+<span class="font-label-md text-label-md font-semibold text-primary">Multi-Stage Statutory Grounding Pipeline</span>
+</div>
+<span class="font-citation-code text-citation-code text-secondary font-medium">3/3 Verification Gates Passed</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-xs font-citation-code text-citation-code">
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-space-xs rounded-lg text-secondary">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="truncate">CMVR Rule 139 matched</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-space-xs rounded-lg text-secondary">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="truncate">MoRTH RT-11036/64 Verified</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-space-xs rounded-lg text-secondary">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="truncate">Karnataka e-Challan SOP OK</span>
+</div>
+</div>
+</div>
+<!-- AI Legal Synthesis Card (Dual-Layer: Plain Language + Statutory Backing) -->
+<div class="w-full lg:max-w-4xl bg-surface-container-lowest rounded-2xl shadow-md overflow-hidden">
+<!-- Top Accent Rule & Header -->
+<div class="h-1.5 w-full bg-secondary"></div>
+<div class="p-space-lg lg:p-space-xl space-y-space-lg">
+<!-- Research Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[20px]">gavel</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Plain-Language Civic Summary</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Synthesized from Central Motor Vehicles Rules &amp; Official MoRTH Notifications</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-container font-citation-code text-citation-code font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">task_alt</span>
+<span>Verbatim Gazette Verified</span>
+</span>
+</div>
+</div>
+<!-- Core Civic Takeaway (Highlighted Card) -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Key Conclusion</span>
+<p class="font-body-lg text-body-lg text-on-surface font-medium leading-relaxed">
+<strong>No, traffic police cannot physically seize your original driving licence for routine minor infractions</strong> (such as failure to wear a helmet or jumping a traffic signal) provided you produce a verified electronic driving licence or registration through the government <strong>DigiLocker</strong> or <strong>mParivahan</strong> applications.
+              </p>
+</div>
+<!-- Plain-Language Breakdown Points -->
+<div class="space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-primary flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">lightbulb</span>
+<span>What The Law Says in Plain English</span>
+</h4>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container space-y-space-xs">
+<div class="flex items-center gap-space-xs text-primary font-headline-sm text-[16px]">
+<span class="material-symbols-outlined text-secondary text-[18px]">smartphone</span>
+<span class="font-semibold">Parity of Electronic Documents</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    Under the 2018 amendment to <strong>Rule 139 of the Central Motor Vehicles Rules (CMVR), 1989</strong>, digital documents displayed via designated government repositories have the same legal standing as physical documents under Section 4 of the Information Technology Act, 2000.
+                  </p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container space-y-space-xs">
+<div class="flex items-center gap-space-xs text-primary font-headline-sm text-[16px]">
+<span class="material-symbols-outlined text-secondary text-[18px]">no_sim</span>
+<span class="font-semibold">Electronic Seizure (No Physical Confiscation)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    Even when an offence legally qualifies for licence impounding or suspension, officers must execute the seizure <em>electronically</em> through the VAHAN / SARATHI database registry. They do not have the right to demand a physical card if the digital version is logged.
+                  </p>
+</div>
+</div>
+</div>
+<!-- Statutory Blockquote Box (Prescribed Source Serif Typography + Amber Border) -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Codified Statutory Provision</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">Gazette Notification G.S.R. 1081(E)</span>
+</div>
+<div class="rounded-xl bg-surface-container-low p-space-md relative overflow-hidden shadow-sm">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-on-tertiary-container"></div>
+<blockquote class="font-statutory-body text-statutory-body text-on-surface italic pl-space-sm leading-relaxed">
+                  "The driver or a conductor with licence may produce in physical or electronic form, within fifteen days from the date of demand: provided that if any document is produced in electronic form through the DigiLocker or mParivahan mobile application, the same shall be treated as equivalent to physical production..."
+                </blockquote>
+<div class="mt-space-sm pt-space-xs pl-space-sm flex items-center justify-between text-on-surface-variant font-citation-code text-citation-code">
+<span class="font-semibold text-primary">Rule 139, Central Motor Vehicles Rules, 1989 (As amended w.e.f. 02-11-2018)</span>
+<span>Ministry of Road Transport and Highways (MoRTH)</span>
+</div>
+</div>
+</div>
+<!-- Missing Context / Statutory Exception Alert Box -->
+<div class="p-space-md rounded-xl bg-surface-container space-y-space-xs">
+<div class="flex items-center gap-space-xs text-tertiary-container">
+<span class="material-symbols-outlined text-on-tertiary-container text-[20px]">warning</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">Critical Legal Exception: When Licence Can Be Impounded</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Under <strong>Section 206(4) of the Motor Vehicles Act, 1988 (2019 Amendment)</strong>, an officer not below the rank of Sub-Inspector may impound your driving licence if the violation is among specified grave offences: driving under the influence of alcohol (Sec 185), dangerous or rash driving causing grievous hurt (Sec 184), or repeated speeding. For standard helmet violations under Section 194D or signal jumps under Section 184 without dangerous reckless escalation, licence seizure is not statutorily warranted.
+              </p>
+</div>
+<!-- Citizen Practical Action Plan & Demeanor Guidance -->
+<div class="space-y-space-sm">
+<h4 class="font-headline-sm text-headline-sm text-primary flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">checklist</span>
+<span>Immediate Civic Next Steps (If Stopped on the Road)</span>
+</h4>
+<div class="space-y-space-xs">
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low">
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary font-citation-code text-citation-code flex items-center justify-center shrink-0 mt-0.5">1</span>
+<div class="text-on-surface font-body-sm text-body-sm">
+<strong>Open DigiLocker / mParivahan:</strong> Show the QR-code enabled authenticated driving licence document within the app. Do not show simple screenshots or gallery images; the officer has the authority to verify the cryptographic digital signature.
+                  </div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low">
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary font-citation-code text-citation-code flex items-center justify-center shrink-0 mt-0.5">2</span>
+<div class="text-on-surface font-body-sm text-body-sm">
+<strong>Cite MoRTH Circular:</strong> Calmly inform: <em>"Sir, as per MoRTH Circular RT-11036/64/2017-MVL and Rule 139 of CMVR, original digital documents on DigiLocker are legally equivalent to physical cards."</em>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low">
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary font-citation-code text-citation-code flex items-center justify-center shrink-0 mt-0.5">3</span>
+<div class="text-on-surface font-body-sm text-body-sm">
+<strong>Ask for Electronic Challan Receipt:</strong> If penalized, pay solely through official state payment gateways (such as Karnataka's Bangalore Traffic Police e-challan or BTP portal) and demand an automated SMS/digital receipt.
+                  </div>
+</div>
+</div>
+</div>
+<!-- Statutory Attributions and Verification Links Drawer -->
+<div class="pt-space-md bg-surface-container-low -mx-space-lg lg:-mx-space-xl -mb-space-lg lg:-mb-space-xl p-space-lg space-y-space-sm">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant font-semibold">
+<span class="material-symbols-outlined text-[16px]">assured_workload</span>
+<span>Authentic Sources Referenced in this Dossier</span>
+</div>
+<span class="font-citation-code text-[11px] text-on-surface-variant">Validated via Legislative Department, Ministry of Law and Justice</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Source Pill 1 -->
+<a class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container text-primary font-citation-code text-citation-code shadow-sm transition-colors" href="https://www.indiacode.nic.in" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-secondary">open_in_new</span>
+<span>India Code: Motor Vehicles Act 1988 (Act 59 of 1988)</span>
+</a>
+<!-- Source Pill 2 -->
+<a class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container text-primary font-citation-code text-citation-code shadow-sm transition-colors" href="https://morth.nic.in" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-secondary">description</span>
+<span>MoRTH Notification No. RT-11036/64/2017-MVL</span>
+</a>
+<!-- Source Pill 3 -->
+<a class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container text-primary font-citation-code text-citation-code shadow-sm transition-colors" href="https://nalsa.gov.in" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">support_agent</span>
+<span>NALSA / DLSA Legal Assistance: Helpline 15100</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Follow-up Suggestion Chips -->
+<div class="w-full lg:max-w-4xl flex flex-wrap items-center gap-space-sm pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Continue research:</span>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-lowest hover:bg-surface-container text-primary font-label-sm text-label-sm shadow-sm transition-colors" onclick="populatePrompt('What should I do if an officer refuses to accept DigiLocker anyway?')">
+            "What if an officer refuses DigiLocker?"
+          </button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-lowest hover:bg-surface-container text-primary font-label-sm text-label-sm shadow-sm transition-colors" onclick="populatePrompt('Which traffic offences allow immediate impounding of vehicle or licence under Section 206?')">
+            "Which offences allow immediate impounding?"
+          </button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-lowest hover:bg-surface-container text-primary font-label-sm text-label-sm shadow-sm transition-colors" onclick="populatePrompt('How do I challenge a false e-challan in Bangalore Virtual Court?')">
+            "How to challenge false e-challan in court?"
+          </button>
+</div>
+</section>
+</div>
+</div>
+<!-- Large Docked Conversational Input Console (Sticky bottom on canvas) -->
+<div class="fixed bottom-10 left-72 right-0 z-30 px-space-lg lg:px-margin pointer-events-none">
+<div class="max-w-5xl mx-auto pointer-events-auto">
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden backdrop-blur-md">
+<!-- Interactive Input Form Wrapper -->
+<form class="p-space-md space-y-space-sm" id="askForm" onsubmit="handleQuerySubmit(event)">
+<!-- Textarea area -->
+<div class="relative">
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md p-space-md rounded-xl resize-none focus:outline-none focus:bg-surface-container transition-all placeholder:text-on-surface-variant/60" id="promptTextarea" placeholder="Describe your legal question here... (e.g., Can a landlord deduct 100% deposit without providing repair invoices under Indian tenancy laws?)" rows="2"></textarea>
+</div>
+<!-- Bottom Action Controls Bar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<!-- Multilingual Voice Toggle -->
+<button class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-all shadow-sm" id="voiceBtn" onclick="toggleVoiceRecording()" title="Speak question in 22 regional Indian languages" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary" id="voiceIcon">mic</span>
+<span id="voiceLabel">Voice in Hindi, English, Tamil...</span>
+</button>
+<!-- Future Attachment Module (Subtle disabled indicator) -->
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant font-label-md text-label-md cursor-not-allowed opacity-75" title="Court notice OCR is scheduled for next release">
+<span class="material-symbols-outlined text-[18px]">attach_file</span>
+<span>Summons / Challan OCR</span>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-surface-container-highest text-on-surface-variant">Module B</span>
+</div>
+<!-- Clear Input Button -->
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors px-space-xs py-1" onclick="clearPrompt()" type="button">
+                Clear
+              </button>
+</div>
+<!-- Submit CTA -->
+<div class="flex items-center gap-space-sm justify-end">
+<button class="inline-flex items-center gap-space-sm bg-secondary text-on-secondary px-space-lg py-2.5 rounded-xl font-label-md text-label-md font-semibold hover:bg-on-secondary-container transition-all shadow-md active:scale-95" type="submit">
+<span>Ask NyayaGuide</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+<!-- Micro-Trust & Statutory Grounding Note -->
+<div class="flex items-center justify-between text-on-surface-variant font-citation-code text-[11px] pt-space-xs">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">verified</span>
+<span>Statutory answers are cross-verified against official Central Acts &amp; High Court precedents.</span>
+</span>
+<span class="hidden sm:inline">Press Shift + Enter for newline</span>
+</div>
+</form>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript Engine for Client Behavior -->
+<script>
+    function populatePrompt(text) {
+      const textarea = document.getElementById('promptTextarea');
+      textarea.value = text;
+      textarea.focus();
+      // Visual feedback highlight
+      textarea.classList.add('bg-surface-container-highest');
+      setTimeout(() => {
+        textarea.classList.remove('bg-surface-container-highest');
+      }, 350);
+    }
+
+    function clearPrompt() {
+      const textarea = document.getElementById('promptTextarea');
+      textarea.value = '';
+      textarea.focus();
+    }
+
+    let isRecording = false;
+    function toggleVoiceRecording() {
+      isRecording = !isRecording;
+      const btn = document.getElementById('voiceBtn');
+      const icon = document.getElementById('voiceIcon');
+      const label = document.getElementById('voiceLabel');
+      
+      if (isRecording) {
+        btn.classList.add('bg-error-container', 'text-on-error-container');
+        icon.classList.remove('text-secondary');
+        icon.classList.add('text-error');
+        icon.innerText = 'graphic_eq';
+        label.innerText = 'Listening (Hindi/EN/Regional)...';
+      } else {
+        btn.classList.remove('bg-error-container', 'text-on-error-container');
+        icon.classList.add('text-secondary');
+        icon.classList.remove('text-error');
+        icon.innerText = 'mic';
+        label.innerText = 'Voice in Hindi, English, Tamil...';
+        
+        // Populate sample text to demonstrate completion
+        populatePrompt("Can police confiscate my phone during a routine vehicle check without warrant in Karnataka?");
+      }
+    }
+
+    function handleQuerySubmit(event) {
+      event.preventDefault();
+      const textarea = document.getElementById('promptTextarea');
+      const query = textarea.value.trim();
+      
+      if (!query) {
+        textarea.focus();
+        return;
+      }
+
+      // Smooth scroll to top of active dossier
+      window.scrollTo({
+        top: 240,
+        behavior: 'smooth'
+      });
+    }
+
+    // Domain pill filter interaction
+    document.querySelectorAll('[data-domain]').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('[data-domain]').forEach(b => {
+          b.className = 'px-space-sm py-1 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-medium';
+        });
+        button.className = 'px-space-sm py-1 rounded-full font-label-sm text-label-sm bg-primary text-on-primary font-medium transition-all';
+      });
+    });
+  </script>
+</div></main><aside class="w-full bg-surface-container-low px-space-lg py-space-sm shadow-[0_-1px_4px_rgba(0,0,0,0.02)]"><div class="w-full flex items-center justify-between flex-wrap gap-space-sm"><div class="flex items-center gap-space-sm text-on-surface-variant"><span class="material-symbols-outlined text-on-tertiary-container text-[18px]">warning</span><p class="font-body-sm text-body-sm"><strong class="font-semibold text-on-surface">Persistent Legal Disclaimer:</strong> NyayaGuide provides legal information and digital literacy assistance, not formal legal counsel. Consult an advocate enrolled with the Bar Council of India for representation.</p></div><div class="flex items-center gap-space-md"><a class="font-label-sm text-label-sm text-secondary hover:text-on-secondary-container transition-colors font-medium" data-path="statutory-disclaimer" href="#">Terms of Literacy</a><a class="font-label-sm text-label-sm text-secondary hover:text-on-secondary-container transition-colors font-medium" data-path="help-faq" href="#">NALSA Integration</a></div></div></aside></div></body></html>

@@ -1,0 +1,100 @@
+[
+  {
+    "key": "driving3",
+    "jurisdiction": "India (central)",
+    "instrument": "Motor Vehicles (Driving) Regulations, 2017",
+    "kind": "regulation",
+    "url": "https://traffic.delhipolice.gov.in/sites/default/files/uploads/2019/07/MVDR.pdf",
+    "first": 16,
+    "last": 29,
+    "numbers": [
+      1,
+      39
+    ],
+    "min_expected": 36
+  },
+  {
+    "key": "mvact",
+    "jurisdiction": "India (central)",
+    "instrument": "Motor Vehicles Act, 1988",
+    "kind": "section",
+    "url": "https://transport.delhi.gov.in/sites/default/files/Transport/generic_multiple_files/mv_act_1988.pdf",
+    "first": 8,
+    "last": 110,
+    "numbers": [
+      1,
+      217
+    ],
+    "min_expected": 120
+  },
+  {
+    "key": "cmvr",
+    "jurisdiction": "India (central)",
+    "instrument": "Central Motor Vehicles Rules, 1989",
+    "kind": "rule",
+    "url": "https://staging.parivahan.gov.in/delhitrafficpolice/sites/default/files/uploads/2019/07/Cmvr1989.pdf",
+    "first": 1,
+    "last": 174,
+    "numbers": [
+      1,
+      180
+    ],
+    "min_expected": 100
+  },
+  {
+    "key": "delhi",
+    "jurisdiction": "Delhi",
+    "instrument": "Delhi Motor Vehicles Rules, 1993",
+    "kind": "rule",
+    "url": "https://traffic.delhipolice.gov.in/sites/default/files/uploads/2019/07/dmvr.pdf",
+    "first": 6,
+    "last": 62,
+    "numbers": [
+      1,
+      126
+    ],
+    "min_expected": 70
+  },
+  {
+    "key": "maharashtra",
+    "jurisdiction": "Maharashtra",
+    "instrument": "Maharashtra Motor Vehicles Rules, 1989",
+    "kind": "rule",
+    "url": "https://transport.maharashtra.gov.in/site/upload/gr/the%20maharashtra%20motor%20vehicles%20rules%2C%201989.pdf",
+    "first": 1,
+    "last": 179,
+    "numbers": [
+      1,
+      300
+    ],
+    "min_expected": 130
+  },
+  {
+    "key": "haryana",
+    "jurisdiction": "Haryana",
+    "instrument": "Haryana Motor Vehicles Rules, 1993",
+    "kind": "rule",
+    "url": "https://cdnbbsr.s3waas.gov.in/s314ea0d5b0cf49525d1866cb1e95ada5d/uploads/2022/07/2022071618.pdf",
+    "first": 1,
+    "last": 75,
+    "numbers": [
+      1,
+      300
+    ],
+    "min_expected": 80
+  },
+  {
+    "key": "hp",
+    "jurisdiction": "Himachal Pradesh",
+    "instrument": "Himachal Pradesh Motor Vehicles Rules, 1999",
+    "kind": "rule",
+    "url": "https://himachal.gov.in/ControlsAsync/ViewFTPFile?qs=KI3gZ53zz1yE7zQVTWhaOzP%2Beb3cLZ68p63GiWXU6hxPv4lhhQJE0Stvwql6uwkP3VAH53czogHOU17S%2F3Oew%2F2KaNIppPfG",
+    "first": 13,
+    "last": 157,
+    "numbers": [
+      1,
+      300
+    ],
+    "min_expected": 50
+  }
+]

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#191c1e","surface-container-high":"#e6e8eb","on-tertiary-container":"#c6841d","primary-fixed":"#d5e3ff","on-primary-fixed":"#021c3a","on-tertiary-fixed-variant":"#643f00","secondary-fixed-dim":"#80d5cb","inverse-surface":"#2d3133","on-error":"#ffffff","outline-variant":"#c4c6ce","outline":"#74777e","surface-container":"#eceef1","surface-tint":"#4a5f81","inverse-on-surface":"#eff1f4","on-primary":"#ffffff","on-surface-variant":"#44474e","tertiary-fixed":"#ffddb6","surface":"#f7f9fc","surface-container-low":"#f2f4f7","on-secondary-fixed-variant":"#00504a","primary-fixed-dim":"#b2c7ee","surface-container-lowest":"#ffffff","primary":"#001632","inverse-primary":"#b2c7ee","surface-container-highest":"#e0e3e6","on-primary-container":"#7d93b7","surface-dim":"#d8dadd","secondary-fixed":"#9cf2e8","on-secondary-fixed":"#00201d","primary-container":"#142b4a","surface-bright":"#f7f9fc","on-background":"#191c1e","error-container":"#ffdad6","on-secondary":"#ffffff","on-tertiary-fixed":"#2a1800","on-tertiary":"#ffffff","on-secondary-container":"#006f67","tertiary-container":"#3e2500","background":"#f7f9fc","surface-variant":"#e0e3e6","secondary-container":"#99efe5","tertiary-fixed-dim":"#ffb959","secondary":"#006a63","tertiary":"#221300","error":"#ba1a1a","on-error-container":"#93000a","on-primary-fixed-variant":"#324768"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter-mobile":"1rem","space-lg":"1.5rem","space-xl":"2rem","gutter":"1.5rem","space-xs":"0.25rem","space-md":"1rem","space-sm":"0.5rem","space-2xl":"3rem","margin":"2.5rem","margin-mobile":"1rem"},"fontFamily":{"headline-lg":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"statutory-body":["\"Source Serif 4\""],"headline-lg-mobile":["Plus Jakarta Sans"],"citation-code":["JetBrains Mono"],"headline-xl":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"headline-xl-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-sm":["Inter"],"label-md":["Inter"]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"statutory-body":["15px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"citation-code":["12px",{"lineHeight":"16px","fontWeight":"500"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-surface-container-high text-on-surface-variant"><div class="max-w-7xl mx-auto px-gutter flex items-center justify-between h-8"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-on-tertiary-container">gavel</span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Legal Information Only — Not Legal Advice</span></div><div class="flex items-center gap-space-sm"><span class="font-citation-code text-citation-code text-on-surface-variant">Citizen Legal Empowerment Initiative</span></div></div></div><div class="h-16"><div class="max-w-7xl mx-auto px-gutter h-full flex items-center justify-between"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[22px]">balance</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">NyayaGuide</span><span class="font-label-sm text-label-sm text-secondary leading-none mt-space-xs font-semibold">National Legal Awareness</span></div></a><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-secondary font-semibold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="ask-nyayaguide" href="#">Ask NyayaGuide</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Browse Laws</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a></nav><div class="flex items-center gap-space-md"><a class="px-space-md py-space-sm bg-secondary text-on-secondary rounded-lg font-body-md text-body-md font-semibold hover:bg-secondary/90 transition-colors shadow-sm" data-path="ask-nyayaguide" href="#">Get Started</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Page Header & Global Search Section -->
+<section class="w-full bg-surface-container-low/60 pb-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Breadcrumb & Authority Index Stamp -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-md mb-space-md">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" data-path="home" href="#">
+<span class="material-symbols-outlined text-[15px]">home</span>
+<span>Home</span>
+</a>
+<span class="text-outline-variant">/</span>
+<span class="text-secondary font-semibold">Statutory Repository</span>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-semibold">Browse Laws</span>
+</div>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container text-on-surface-variant font-citation-code text-citation-code">
+<span class="w-2 h-2 rounded-full bg-secondary inline-block animate-pulse"></span>
+<span>India Code Sync v4.12 · Gazette Daily Ingestion Active</span>
+</div>
+</div>
+<!-- Main Headline & Subtitle -->
+<div class="max-w-3xl mb-space-lg">
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight mb-space-xs">
+          Explore Indian Laws
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Find Central Acts, Subordinate Rules, Gazetted Notifications, and Judicial Codes cross-verified against official legislative gazettes.
+        </p>
+</div>
+<!-- Prominent Universal Legal Search Box -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-sm mb-space-md">
+<div class="flex flex-col md:flex-row items-center gap-space-sm">
+<div class="flex items-center flex-1 w-full px-space-sm gap-space-sm">
+<span class="material-symbols-outlined text-outline text-[22px]">search</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none py-space-xs" id="statuteSearchInput" placeholder="Search by Act name, section, rule number, or keyword (e.g. 'Rule 139 CMVR', 'Sec 177')..." type="text" value="Motor Vehicles Act"/>
+<button class="text-outline hover:text-on-surface transition-colors p-1" id="clearSearchBtn" title="Clear search query" type="button">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto justify-end">
+<button class="px-space-md py-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface rounded-lg font-body-md text-body-md flex items-center gap-space-xs transition-colors" title="Filter by jurisdiction" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">tune</span>
+<span class="hidden sm:inline">Advanced</span>
+</button>
+<button class="w-full sm:w-auto px-space-lg py-space-sm bg-secondary hover:bg-secondary/90 text-on-secondary font-body-md text-body-md font-semibold rounded-lg shadow-sm flex items-center justify-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">travel_explore</span>
+<span>Search Statutes</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Suggested Statutory Filter Chips -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline mr-space-xs">Frequent Queries:</span>
+<button class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-secondary-container/40 text-on-secondary-container font-citation-code text-citation-code hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-[14px]">auto_stories</span>
+<span>Motor Vehicles Act, 1988</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container text-on-surface-variant font-citation-code text-citation-code hover:bg-surface-container-high transition-colors">
+<span>Rule 139 CMVR</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container text-on-surface-variant font-citation-code text-citation-code hover:bg-surface-container-high transition-colors">
+<span>Section 177 MVA</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container text-on-surface-variant font-citation-code text-citation-code hover:bg-surface-container-high transition-colors">
+<span>BNS 2023 (Penal Code)</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container text-on-surface-variant font-citation-code text-citation-code hover:bg-surface-container-high transition-colors">
+<span>Consumer Protection 2019</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container text-on-surface-variant font-citation-code text-citation-code hover:bg-surface-container-high transition-colors">
+<span>RTI Section 4</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Secondary Metadata & Utility Bar -->
+<section class="w-full bg-surface-container-high/40 py-space-sm">
+<div class="max-w-7xl mx-auto px-gutter flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-citation-code text-citation-code text-on-surface font-semibold">
+          3,420 Central &amp; State Statutes Indexed
+        </span>
+<span class="text-outline-variant">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+          Verified via e-Gazette &amp; India Code Legislative Repository
+        </span>
+<span class="text-outline-variant">•</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-citation-code text-[11px] uppercase tracking-wider font-semibold">
+          Sample Educational Codex
+        </span>
+</div>
+<!-- Sorting & View Controls -->
+<div class="flex items-center gap-space-md self-end sm:self-auto">
+<div class="flex items-center gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="sortDropdown">Sort:</label>
+<select class="bg-surface-container-lowest text-on-surface font-body-sm text-body-sm rounded px-space-sm py-1 focus:outline-none focus:ring-1 focus:ring-secondary" id="sortDropdown">
+<option selected="">Relevance (Default)</option>
+<option>Recently Updated / Gazette Enacted</option>
+<option>Alphabetical (A-Z)</option>
+<option>Most Consulted Sections</option>
+</select>
+</div>
+<!-- View Toggle (Grid / List) -->
+<div class="flex items-center bg-surface-container-lowest rounded p-0.5">
+<button class="p-1 rounded bg-secondary text-on-secondary transition-colors" id="viewListBtn" title="Detailed List View">
+<span class="material-symbols-outlined text-[18px]">view_agenda</span>
+</button>
+<button class="p-1 rounded text-on-surface-variant hover:text-on-surface transition-colors" id="viewGridBtn" title="Compact Grid View">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Layout (Sidebar + Results) -->
+<div class="w-full max-w-7xl mx-auto px-gutter py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- LEFT FILTER SIDEBAR (~300px / 4 columns on 12-col grid) -->
+<aside class="lg:col-span-4 xl:col-span-3 space-y-space-lg">
+<!-- Filter Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-lg">
+<!-- Filter Header -->
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">filter_list</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Filter Legislation</h2>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:underline font-semibold">
+              Reset All
+            </button>
+</div>
+<!-- 1. Jurisdiction -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold mb-space-sm">
+              Jurisdiction
+            </h3>
+<div class="space-y-space-xs">
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input checked="" class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Central (All India)</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">1,840</span>
+</label>
+<!-- State Enactments Collapsible Group -->
+<details class="group" open="">
+<summary class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer list-none">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-outline transition-transform group-open:rotate-90">chevron_right</span>
+<span class="font-body-md text-body-md text-on-surface">State Enactments</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">1,580</span>
+</summary>
+<div class="pl-space-lg pt-space-xs space-y-space-xs">
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-3.5 h-3.5" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Karnataka</span>
+</div>
+<span class="font-citation-code text-[11px] text-outline">142</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-3.5 h-3.5" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Maharashtra</span>
+</div>
+<span class="font-citation-code text-[11px] text-outline">198</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-3.5 h-3.5" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Delhi NCT</span>
+</div>
+<span class="font-citation-code text-[11px] text-outline">112</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-3.5 h-3.5" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tamil Nadu</span>
+</div>
+<span class="font-citation-code text-[11px] text-outline">164</span>
+</label>
+</div>
+</details>
+</div>
+</div>
+<!-- 2. Document Type -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold mb-space-sm">
+              Document Type
+            </h3>
+<div class="space-y-space-xs">
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input checked="" class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Acts (Parliamentary)</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">1,240</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input checked="" class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Codified Rules (CMVR, etc.)</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">890</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input checked="" class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Gazette Notifications</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">745</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Official Circulars / SOPs</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">545</span>
+</label>
+</div>
+</div>
+<!-- 3. Legal Category (Available datasets in NyayaGuide) -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold mb-space-sm">
+              Legal Category
+            </h3>
+<div class="space-y-space-xs">
+<label class="flex items-center justify-between p-space-xs rounded bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input checked="" class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-primary font-semibold">Motor Vehicles &amp; Safety</span>
+</div>
+<span class="font-citation-code text-citation-code font-semibold text-secondary">14 docs</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Criminal Law &amp; BNS Transition</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">8 docs</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Consumer &amp; E-Commerce</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">6 docs</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Digital &amp; IT Regulations</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">4 docs</span>
+</label>
+<label class="flex items-center justify-between p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-space-xs">
+<input class="rounded text-secondary focus:ring-secondary w-4 h-4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Tenancy &amp; Urban Housing</span>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">5 docs</span>
+</label>
+</div>
+</div>
+<!-- 4. Year of Enactment / Amendment -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold mb-space-sm">
+              Enactment Era
+            </h3>
+<div class="space-y-space-xs">
+<label class="flex items-center gap-space-xs p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<input checked="" class="text-secondary focus:ring-secondary" name="enactment_era" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface">Post-2020 Amendments</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<input class="text-secondary focus:ring-secondary" name="enactment_era" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface">2000 – 2019 Modern Codifications</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<input class="text-secondary focus:ring-secondary" name="enactment_era" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface">1980 – 1999 Classical Acts</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<input class="text-secondary focus:ring-secondary" name="enactment_era" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface">Pre-1980 Historical Acts</span>
+</label>
+</div>
+</div>
+<!-- 5. Document Enactment Status -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold mb-space-sm">
+              Operational Status
+            </h3>
+<div class="space-y-space-xs">
+<label class="flex items-center gap-space-xs p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<input checked="" class="text-secondary focus:ring-secondary" name="doc_status" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Currently In Force (Amended)</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<input class="text-secondary focus:ring-secondary" name="doc_status" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Gazette Notified (Transitioning)</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-xs rounded hover:bg-surface-container-low cursor-pointer">
+<input class="text-secondary focus:ring-secondary" name="doc_status" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Repealed / Historical Reference</span>
+</label>
+</div>
+</div>
+<!-- Verification Badge in Sidebar -->
+<div class="p-space-sm rounded-lg bg-surface-container flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">verified_user</span>
+<div>
+<span class="font-label-sm text-label-sm font-semibold text-primary block">Gazette Verified Tier-1</span>
+<p class="font-citation-code text-[11px] text-on-surface-variant mt-0.5 leading-snug">
+                Codified against official Legislative Department releases &amp; Ministry Notifications.
+              </p>
+</div>
+</div>
+</div>
+<!-- Quick Access to Constitution & Schedules card -->
+<div class="bg-primary text-on-primary rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-surface-tint/20 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center gap-space-xs text-tertiary-fixed mb-space-xs">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Fundamental Law</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-space-xs">The Constitution of India</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim mb-space-md">
+            Indexed with all 106 Constitutional Amendments, Fundamental Rights (Part III), and Union/State Lists.
+          </p>
+<a class="inline-flex items-center gap-space-xs text-secondary-fixed hover:text-white font-label-md text-label-md font-semibold transition-colors" href="#">
+<span>Read Constitutional Codex</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</aside>
+<!-- RIGHT CONTENT AREA (~900px / 8-9 columns) -->
+<main class="lg:col-span-8 xl:col-span-9 space-y-space-lg">
+<!-- Active Filter Chips Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm bg-surface-container-lowest p-space-sm rounded-xl shadow-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Applied Filters:</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-surface-container font-body-sm text-body-sm text-on-surface">
+<span class="font-semibold text-primary">Jurisdiction:</span> Central
+              <button class="material-symbols-outlined text-[14px] text-outline hover:text-error transition-colors">close</button>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-secondary-container/50 font-body-sm text-body-sm text-on-secondary-container">
+<span class="font-semibold">Category:</span> Motor Vehicles &amp; Safety
+              <button class="material-symbols-outlined text-[14px] text-outline hover:text-error transition-colors">close</button>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-surface-container font-body-sm text-body-sm text-on-surface">
+<span class="font-semibold text-primary">Status:</span> In Force
+              <button class="material-symbols-outlined text-[14px] text-outline hover:text-error transition-colors">close</button>
+</span>
+</div>
+<button class="font-label-sm text-label-sm text-secondary hover:underline font-semibold whitespace-nowrap">
+            Clear All Filters
+          </button>
+</div>
+<!-- STATUTORY DOCUMENT LIST -->
+<div class="space-y-space-md" id="statutoryCardContainer">
+<!-- DOCUMENT 1: Motor Vehicles Act, 1988 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<!-- Accent Top Stripe for Primary Legislation -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-secondary"></div>
+<div class="flex flex-col gap-space-md">
+<!-- Top Badges & Meta Row -->
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-primary text-on-primary font-citation-code text-citation-code font-semibold">
+                    Central Act
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-citation-code text-citation-code font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span>
+                    In Force · Amended 2019
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-citation-code text-[11px]">
+                    Act No. 59 of 1988
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-citation-code text-[11px] font-semibold">
+                    Demo Data - Codified
+                  </span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">update</span>
+<span>Verified: 12 April 2025</span>
+</div>
+</div>
+<!-- Main Title & Responsible Authority -->
+<div>
+<h3 class="font-headline-md text-headline-md text-primary tracking-tight mb-1 hover:text-secondary cursor-pointer transition-colors">
+                  Motor Vehicles Act, 1988 (Act No. 59 of 1988)
+                </h3>
+<p class="font-citation-code text-citation-code text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">account_balance</span>
+<span>Ministry of Road Transport and Highways (MoRTH) &amp; Legislative Department</span>
+</p>
+</div>
+<!-- Key Metrics Strip -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm bg-surface-container-low/60 p-space-sm rounded-lg">
+<div>
+<span class="font-label-sm text-label-sm text-outline block">Indexed Sections</span>
+<span class="font-headline-sm text-headline-sm text-primary">217 Sections</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block">Structural Divisions</span>
+<span class="font-headline-sm text-headline-sm text-primary">14 Chapters</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block">Statutory Schedules</span>
+<span class="font-headline-sm text-headline-sm text-primary">2 Schedules</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block">Concordance Status</span>
+<span class="font-headline-sm text-headline-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+                    100% Codified
+                  </span>
+</div>
+</div>
+<!-- Summary Paragraph -->
+<p class="font-body-md text-body-md text-on-surface">
+                Comprehensive parliamentary legislation governing road transport licensing, vehicle fitness registration, speed limits, mandatory safety standards, the revised 2019 penalty structure, and compulsory third-party vehicle insurance.
+              </p>
+<!-- Statutory Pull-Quote: Key referenced sections -->
+<div class="p-space-sm rounded-lg bg-surface-container border-l-4 border-on-tertiary-container">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold block mb-space-xs">
+                  Frequently Cited Sections in Traffic Police Encounters:
+                </span>
+<div class="flex flex-wrap items-center gap-space-xs">
+<a class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-secondary-container/40 text-primary font-citation-code text-citation-code transition-colors flex items-center gap-1" href="#">
+<span class="font-semibold text-secondary">Sec 130</span>
+<span>Production of licence on demand</span>
+</a>
+<a class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-secondary-container/40 text-primary font-citation-code text-citation-code transition-colors flex items-center gap-1" href="#">
+<span class="font-semibold text-secondary">Sec 177</span>
+<span>General penalty for offences</span>
+</a>
+<a class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-secondary-container/40 text-primary font-citation-code text-citation-code transition-colors flex items-center gap-1" href="#">
+<span class="font-semibold text-secondary">Sec 185</span>
+<span>Breath analysis &amp; DUI thresholds</span>
+</a>
+<a class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-secondary-container/40 text-primary font-citation-code text-citation-code transition-colors flex items-center gap-1" href="#">
+<span class="font-semibold text-secondary">Sec 206(4)</span>
+<span>Impounding conditions &amp; seizure</span>
+</a>
+</div>
+</div>
+<!-- Bottom Actions Bar -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-body-sm text-body-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Official Gazette PDF</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-body-sm text-body-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">bookmark_border</span>
+<span>Bookmark Act</span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm">
+<a class="px-space-md py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-body-md text-body-md font-semibold transition-colors flex items-center justify-center gap-1" href="#">
+<span>View 217 Sections</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="px-space-md py-space-sm rounded-lg bg-secondary hover:bg-secondary/90 text-on-secondary font-body-md text-body-md font-semibold transition-colors shadow-sm flex items-center justify-center gap-space-xs" data-path="ask-nyayaguide" href="#">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Ask AI About This Law</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- DOCUMENT 2: Central Motor Vehicles Rules, 1989 (CMVR) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex flex-col gap-space-md">
+<!-- Top Badges & Meta Row -->
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface font-citation-code text-citation-code font-semibold">
+                    Subordinate Rules
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-citation-code text-citation-code font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span>
+                    In Force · Amended 2024
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-citation-code text-[11px] font-semibold">
+                    Demo Data - Codified
+                  </span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">update</span>
+<span>Verified: 02 May 2025</span>
+</div>
+</div>
+<!-- Title & Authority -->
+<div>
+<h3 class="font-headline-md text-headline-md text-primary tracking-tight mb-1 hover:text-secondary cursor-pointer transition-colors">
+                  Central Motor Vehicles Rules, 1989 (CMVR)
+                </h3>
+<p class="font-citation-code text-citation-code text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">description</span>
+<span>Ministry of Road Transport and Highways (MoRTH)</span>
+</p>
+</div>
+<!-- Summary Paragraph -->
+<p class="font-body-md text-body-md text-on-surface">
+                The technical procedural codex defining driver examination testing, fitness certificates, Pollution Under Control (PUC) standards, electronic document presentation mandates via DigiLocker, and commercial vehicle tracking equipment.
+              </p>
+<!-- Referenced Key Rules -->
+<div class="p-space-sm rounded-lg bg-surface-container border-l-4 border-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold block mb-space-xs">
+                  Critical Citizen Operational Provisions:
+                </span>
+<div class="flex flex-wrap items-center gap-space-xs">
+<a class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-secondary-container/40 text-primary font-citation-code text-citation-code transition-colors flex items-center gap-1" href="#">
+<span class="font-semibold text-secondary">Rule 139</span>
+<span>Digital document parity via DigiLocker / mParivahan</span>
+</a>
+<a class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-secondary-container/40 text-primary font-citation-code text-citation-code transition-colors flex items-center gap-1" href="#">
+<span class="font-semibold text-secondary">Rule 115</span>
+<span>Emission &amp; PUC Certification Protocols</span>
+</a>
+<a class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-secondary-container/40 text-primary font-citation-code text-citation-code transition-colors flex items-center gap-1" href="#">
+<span class="font-semibold text-secondary">Rule 125</span>
+<span>Safety belts, child restraints &amp; helmets</span>
+</a>
+</div>
+</div>
+<!-- Bottom Actions Bar -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm pt-space-xs">
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                  178 Codified Rules · 8 Technical Schedules
+                </span>
+<div class="flex items-center gap-space-sm">
+<a class="px-space-md py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-body-md text-body-md font-semibold transition-colors flex items-center justify-center gap-1" href="#">
+<span>View Rules &amp; Forms</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="px-space-md py-space-sm rounded-lg bg-secondary hover:bg-secondary/90 text-on-secondary font-body-md text-body-md font-semibold transition-colors shadow-sm flex items-center justify-center gap-space-xs" data-path="ask-nyayaguide" href="#">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Ask AI About CMVR</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- DOCUMENT 3: Motor Vehicles (Amendment) Act, 2019 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-primary-container text-on-primary font-citation-code text-citation-code font-semibold">
+                    Amendment Act
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-citation-code text-citation-code font-semibold">
+                    In Force w.e.f. Sept 2019
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-citation-code text-[11px]">
+                    Act No. 32 of 2019
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-citation-code text-[11px] font-semibold">
+                    Demo Data - Codified
+                  </span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">update</span>
+<span>Verified: 28 March 2025</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary tracking-tight mb-1 hover:text-secondary cursor-pointer transition-colors">
+                  Motor Vehicles (Amendment) Act, 2019 (Act No. 32 of 2019)
+                </h3>
+<p class="font-citation-code text-citation-code text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">history_edu</span>
+<span>Parliament of India / Ministry of Law and Justice</span>
+</p>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                Landmark legislative reform introducing automated camera speed-traps, compulsory statutory protection for Good Samaritans assisting road accident victims (Section 134A), enhanced juvenile driving liabilities, and exponential fine recalibrations.
+              </p>
+<!-- Key Amending Provisions -->
+<div class="flex flex-wrap gap-space-xs">
+<div class="px-space-sm py-1 rounded bg-surface-container font-citation-code text-citation-code text-primary">
+<span class="font-semibold text-secondary">Sec 134A:</span> Good Samaritan Civil &amp; Criminal Immunity
+                </div>
+<div class="px-space-sm py-1 rounded bg-surface-container font-citation-code text-citation-code text-primary">
+<span class="font-semibold text-secondary">Sec 194D:</span> Helmet &amp; ISI Specification Non-compliance
+                </div>
+<div class="px-space-sm py-1 rounded bg-surface-container font-citation-code text-citation-code text-primary">
+<span class="font-semibold text-secondary">Sec 194E:</span> Obstruction of Emergency Vehicles (Ambulances)
+                </div>
+</div>
+<!-- Bottom Actions Bar -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm pt-space-xs">
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                  93 Amending Clauses · Gazetted 09 Aug 2019
+                </span>
+<div class="flex items-center gap-space-sm">
+<a class="px-space-md py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-body-md text-body-md font-semibold transition-colors flex items-center justify-center gap-1" href="#">
+<span>View Amendment Text</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="px-space-md py-space-sm rounded-lg bg-secondary hover:bg-secondary/90 text-on-secondary font-body-md text-body-md font-semibold transition-colors shadow-sm flex items-center justify-center gap-space-xs" data-path="ask-nyayaguide" href="#">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Ask AI About 2019 Changes</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- DOCUMENT 4: MoRTH Advisory Circular on Electronic Document Acceptance -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-tertiary-container text-tertiary-fixed font-citation-code text-citation-code font-semibold">
+                    Official SOP / Circular
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-citation-code text-citation-code font-semibold">
+                    Active Guidance
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-citation-code text-[11px]">
+                    No. RT-11036/64/2017-MVL
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-citation-code text-[11px] font-semibold">
+                    Demo Data - Codified
+                  </span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">update</span>
+<span>Verified: 15 Jan 2025</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary tracking-tight mb-1 hover:text-secondary cursor-pointer transition-colors">
+                  MoRTH Advisory Circular on Electronic Driving Licences &amp; Vehicle RC (2018)
+                </h3>
+<p class="font-citation-code text-citation-code text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">verified</span>
+<span>Joint Secretary (Transport), MoRTH, Govt. of India to All Principal Secretaries &amp; DGPs</span>
+</p>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                Binding operational guidelines issued directly to State Police Chiefs and Transport Commissioners mandating full statutory equivalence of mParivahan and DigiLocker certificates with original plastic cards, explicitly prohibiting physical vehicle impounding solely for non-presentation of paper documents.
+              </p>
+<!-- Statutory quote styling -->
+<blockquote class="bg-surface-container-low p-space-sm rounded border-l-4 border-on-tertiary-container font-statutory-body text-statutory-body text-on-surface italic">
+                “...production of physical documents like Registration Certificate, Insurance, Fitness and Permit is not required if the same are available in electronic form on the DigiLocker platform or mParivahan app... The enforcement agencies shall not demand physical documents.”
+              </blockquote>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm pt-space-xs">
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                  4 Operational Directives · Recognized in all 28 States &amp; 8 UTs
+                </span>
+<div class="flex items-center gap-space-sm">
+<a class="px-space-md py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-body-md text-body-md font-semibold transition-colors flex items-center justify-center gap-1" href="#">
+<span>View Full Advisory</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="px-space-md py-space-sm rounded-lg bg-secondary hover:bg-secondary/90 text-on-secondary font-body-md text-body-md font-semibold transition-colors shadow-sm flex items-center justify-center gap-space-xs" data-path="ask-nyayaguide" href="#">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Explain to Police</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- DOCUMENT 5: Bharatiya Nyaya Sanhita, 2023 (BNS) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-primary text-on-primary font-citation-code text-citation-code font-semibold">
+                    Central Criminal Code
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-citation-code text-citation-code font-semibold">
+                    In Force w.e.f. 1 July 2024
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-citation-code text-[11px]">
+                    Act No. 45 of 2023
+                  </span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-citation-code text-[11px] font-semibold">
+                    Demo Data - Codified
+                  </span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">update</span>
+<span>Verified: 10 May 2025</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary tracking-tight mb-1 hover:text-secondary cursor-pointer transition-colors">
+                  Bharatiya Nyaya Sanhita, 2023 (BNS)
+                </h3>
+<p class="font-citation-code text-citation-code text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">gavel</span>
+<span>Ministry of Home Affairs / Parliament of India</span>
+</p>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                The comprehensive codification replacing the colonial Indian Penal Code, 1860. Features cross-mapped concordance tables for rash and negligent driving (Section 281 BNS, previously Sec 279 IPC) and modern community service penalties.
+              </p>
+<!-- IPC to BNS Concordance Quick Highlight -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between gap-space-sm flex-wrap">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">sync_alt</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">IPC 1860 to BNS 2023 Concordance Active:</span>
+</div>
+<div class="flex items-center gap-space-xs font-citation-code text-citation-code">
+<span class="px-2 py-0.5 rounded bg-surface-container line-through text-outline">IPC Sec 279</span>
+<span class="text-secondary font-bold">→</span>
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-semibold">BNS Sec 281 (Rash Driving)</span>
+</div>
+</div>
+<!-- Bottom Actions Bar -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm pt-space-xs">
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                  358 Sections · 20 Chapters · Cross-Mapped to IPC 1860
+                </span>
+<div class="flex items-center gap-space-sm">
+<a class="px-space-md py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-body-md text-body-md font-semibold transition-colors flex items-center justify-center gap-1" href="#">
+<span>View Concordance Table</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="px-space-md py-space-sm rounded-lg bg-secondary hover:bg-secondary/90 text-on-secondary font-body-md text-body-md font-semibold transition-colors shadow-sm flex items-center justify-center gap-space-xs" data-path="ask-nyayaguide" href="#">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Ask AI About BNS</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination Controls -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+            Showing <strong class="text-on-surface font-semibold">1 - 5</strong> of <strong class="text-on-surface font-semibold">32 results</strong> in Motor Vehicles &amp; Traffic Safety
+          </span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container text-outline hover:text-on-surface font-body-sm text-body-sm flex items-center gap-1 transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+<span>Previous</span>
+</button>
+<button class="w-8 h-8 rounded bg-secondary text-on-secondary font-citation-code text-citation-code font-bold">
+              1
+            </button>
+<button class="w-8 h-8 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-citation-code text-citation-code transition-colors">
+              2
+            </button>
+<button class="w-8 h-8 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-citation-code text-citation-code transition-colors">
+              3
+            </button>
+<span class="px-1 text-outline font-citation-code">...</span>
+<button class="w-8 h-8 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-citation-code text-citation-code transition-colors">
+              7
+            </button>
+<button class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-body-sm text-body-sm flex items-center gap-1 transition-colors">
+<span>Next</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Missing / Request Statute Ingestion Card -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">find_in_page</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Looking for a state enactment or municipal bye-law not indexed yet?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Citizens and legal practitioners can submit official India Code or State Gazette URLs for expedited AI parsing and concordance indexing.
+              </p>
+</div>
+</div>
+<button class="px-space-md py-space-sm bg-surface-container-highest hover:bg-surface-container text-primary font-body-md text-body-md font-semibold rounded-lg shrink-0 transition-colors flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Request Ingestion</span>
+</button>
+</div>
+</main>
+</div>
+</div>
+<!-- Interactive Search / Filter Script -->
+<script>
+    (function() {
+      const searchInput = document.getElementById('statuteSearchInput');
+      const clearBtn = document.getElementById('clearSearchBtn');
+      const viewListBtn = document.getElementById('viewListBtn');
+      const viewGridBtn = document.getElementById('viewGridBtn');
+      const container = document.getElementById('statutoryCardContainer');
+
+      if (clearBtn && searchInput) {
+        clearBtn.addEventListener('click', function() {
+          searchInput.value = '';
+          searchInput.focus();
+        });
+      }
+
+      if (viewGridBtn && viewListBtn && container) {
+        viewGridBtn.addEventListener('click', function() {
+          viewGridBtn.classList.add('bg-secondary', 'text-on-secondary');
+          viewGridBtn.classList.remove('text-on-surface-variant');
+          viewListBtn.classList.remove('bg-secondary', 'text-on-secondary');
+          viewListBtn.classList.add('text-on-surface-variant');
+          container.classList.remove('space-y-space-md');
+          container.classList.add('grid', 'grid-cols-1', 'md:grid-cols-2', 'gap-space-md');
+        });
+
+        viewListBtn.addEventListener('click', function() {
+          viewListBtn.classList.add('bg-secondary', 'text-on-secondary');
+          viewListBtn.classList.remove('text-on-surface-variant');
+          viewGridBtn.classList.remove('bg-secondary', 'text-on-secondary');
+          viewGridBtn.classList.add('text-on-surface-variant');
+          container.classList.add('space-y-space-md');
+          container.classList.remove('grid', 'grid-cols-1', 'md:grid-cols-2', 'gap-space-md');
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-2xl"><div class="max-w-7xl mx-auto px-gutter py-space-2xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-2xl"><div><div class="flex items-center gap-space-sm mb-space-md"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">balance</span></div><span class="font-headline-sm text-headline-sm text-primary">NyayaGuide</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">An authoritative civic-tech intelligence initiative engineered to make constitutional rights, central acts, and court procedures comprehensible to every citizen of India.</p><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">verified</span><span class="font-label-sm text-label-sm">Public Civic Infrastructure</span></div></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Browse Laws</h4><ul class="space-y-space-sm"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Bharatiya Nyaya Sanhita (BNS)</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Consumer Protection Act</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Right to Information (RTI)</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Motor Vehicles Act</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Labour &amp; Employment Codes</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Official Sources</h4><ul class="space-y-space-sm"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Supreme Court of India (e-SCR)</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">India Code Legislative Repository</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Ministry of Law and Justice</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">National Legal Services Authority (NALSA)</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Gazette of India</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">About NyayaGuide</h4><ul class="space-y-space-sm mb-space-lg"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">Methodology &amp; Verification</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy &amp; Data Security</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Institutional Verification</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Citizen Assistance Helpline</a></li></ul><div class="bg-surface-container p-space-sm rounded-lg"><span class="font-label-sm text-label-sm text-on-surface-variant block uppercase tracking-wider mb-space-xs">Language Support</span><span class="font-body-sm text-body-sm text-primary font-medium">English, Hindi &amp; 10 Regional Languages</span></div></div></div><div class="bg-surface-container-high rounded-xl p-space-md mb-space-lg"><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-error text-[20px] shrink-0 mt-space-xs">warning</span><div><h5 class="font-label-md text-label-md text-on-surface font-semibold mb-space-xs">Statutory Legal Disclaimer</h5><p class="font-statutory-body text-statutory-body text-on-surface-variant italic">NyayaGuide is an educational civic-technology platform established solely to enhance public legal literacy and awareness. The content, automated synthesized explanations, statutory references, and procedural guides provided across this interface do not constitute, under any circumstances, formal legal counsel, institutional representation, or an advocate-client fiduciary relationship. Laws, jurisdictional rules, and judicial precedents vary and undergo frequent amendments. For case representation, filing in court, or tailored legal counsel, citizens must consult an advocate duly enrolled with the Bar Council of India or reach out to District Legal Services Authorities (DLSA) under the Legal Services Authorities Act, 1987.</p></div></div></div><div class="flex flex-col md:flex-row items-center justify-between pt-space-md gap-space-sm text-on-surface-variant"><span class="font-body-sm text-body-sm">© 2024 NyayaGuide Initiative. Built for Civic Empowerment.</span><div class="flex items-center gap-space-lg"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">Terms of Service</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Citizen Rights Charter</a></div></div></div></footer></body></html>

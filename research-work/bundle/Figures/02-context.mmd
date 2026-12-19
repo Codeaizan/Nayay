@@ -1,0 +1,8 @@
+flowchart TB
+N0["Reader<br/>Person asking a question"]
+N1["0   NyayaGuide<br/>Traffic information system"]
+N2["Reader<br/>Same person receives result"]
+N3["Maintainer<br/>Offline editorial role"]
+N0 -->|Question, language, date and document format| N1
+N1 -->|Cited answer, request for details or coverage notice| N2
+N3 -->|Curated source records| N1

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline":"#74777e","surface-container-lowest":"#ffffff","on-primary":"#ffffff","primary-container":"#142b4a","on-tertiary-fixed":"#2a1800","on-surface-variant":"#44474e","secondary-fixed":"#9cf2e8","inverse-on-surface":"#eff1f4","surface-bright":"#f7f9fc","tertiary-fixed":"#ffddb6","secondary-fixed-dim":"#80d5cb","tertiary":"#221300","surface-dim":"#d8dadd","on-secondary-container":"#006f67","outline-variant":"#c4c6ce","surface-container":"#eceef1","primary":"#001632","primary-fixed":"#d5e3ff","on-primary-fixed-variant":"#324768","on-surface":"#191c1e","on-primary-fixed":"#021c3a","surface-container-highest":"#e0e3e6","tertiary-container":"#3e2500","on-error-container":"#93000a","inverse-primary":"#b2c7ee","on-tertiary-container":"#c6841d","error":"#ba1a1a","on-tertiary-fixed-variant":"#643f00","on-error":"#ffffff","surface-tint":"#4a5f81","surface":"#f7f9fc","on-secondary-fixed":"#00201d","on-primary-container":"#7d93b7","secondary":"#006a63","on-secondary-fixed-variant":"#00504a","background":"#f7f9fc","error-container":"#ffdad6","surface-variant":"#e0e3e6","inverse-surface":"#2d3133","surface-container-high":"#e6e8eb","on-background":"#191c1e","on-secondary":"#ffffff","on-tertiary":"#ffffff","tertiary-fixed-dim":"#ffb959","secondary-container":"#99efe5","primary-fixed-dim":"#b2c7ee","surface-container-low":"#f2f4f7"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-mobile":"1rem","space-md":"1rem","space-xl":"2rem","gutter-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-2xl":"3rem","gutter":"1.5rem","margin":"2.5rem"},fontFamily:{"body-lg":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-md":["Inter"],"citation-code":["JetBrains Mono"],"statutory-body":["\"Source Serif 4\""],"label-sm":["Inter"],"body-sm":["Inter"],"headline-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"]},fontSize:{"body-lg":["16px",{lineHeight:"26px",fontWeight:"400"}],"headline-md":["22px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["13px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"500"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.015em",fontWeight:"700"}],"body-md":["14px",{lineHeight:"22px",fontWeight:"400"}],"citation-code":["12px",{lineHeight:"16px",fontWeight:"500"}],"statutory-body":["15px",{lineHeight:"24px",letterSpacing:"0.01em",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.04em",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",letterSpacing:"-0.005em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.015em",fontWeight:"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(20,43,74,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm tracking-tight"><span class="material-symbols-outlined text-secondary text-[26px]">balance</span><span>Nyaya<span class="text-secondary">Guide</span></span></div><span class="hidden lg:inline-flex items-center px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-citation-code text-citation-code">CIVIC AI v2.4</span></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-secondary font-headline-sm"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="ask-nyayaguide" href="#">Ask NyayaGuide</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Browse Laws</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a aria-current="page" class="transition-colors text-secondary font-headline-sm" data-path="guardrails-suite" href="#">AI Guardrails</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-secondary text-on-secondary hover:bg-secondary/90 transition-colors shadow-[0_1px_3px_rgba(20,43,74,0.06)]" href="tel:15100"><span class="material-symbols-outlined text-[18px]">call</span><span class="font-label-sm text-label-sm tracking-wide uppercase">NALSA Helpline 15100</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-64px)]"><div class="flex flex-col w-full">
+<div class="w-full bg-surface-container-low pb-space-2xl">
+<div class="max-w-7xl mx-auto px-margin pt-space-lg flex flex-col gap-space-lg">
+<!-- Stepper / Breadcrumbs & Docket Meta -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Ask NyayaGuide</a>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="font-citation-code text-citation-code px-space-xs py-0.5 rounded bg-surface-container text-on-surface">DOCKET #NYA-2025-5103</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="text-secondary font-semibold">Clarification Required</span>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container px-space-md py-1 rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span>
+<span class="font-citation-code text-citation-code text-on-surface-variant font-medium">STATUTORY ROUTING: STATE JURISDICTION GATE</span>
+</div>
+</div>
+<!-- Citizen Original Question Card with Ambient Gradient -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm">
+<div class="absolute -right-16 -top-16 w-56 h-56 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-space-md relative z-10">
+<div class="flex items-start gap-space-md max-w-3xl">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">quick_reference_all</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Citizen Legal Prompt</span>
+<span class="font-citation-code text-[11px] text-outline">• Logged 11:42 AM IST</span>
+</div>
+<p class="font-statutory-body text-[17px] leading-[26px] text-primary italic">
+                “What is the notice period required before a landlord can ask a tenant to vacate, and how much security deposit can be legally deducted?”
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0 self-start bg-surface-container px-space-sm py-1 rounded-md text-on-surface-variant font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">verified_user</span>
+<span>BNS-CIV-2024</span>
+</div>
+</div>
+</div>
+<!-- State 2 Main Grid: Interaction Form (8 cols) + Dynamic Resolution Preview (4 cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left: Clarification Form Panel (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Friendly Clarification Callout Header -->
+<div class="bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[28px] text-primary">edit_note</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-amber-100 text-amber-900 font-label-sm text-label-sm font-semibold uppercase">Clarification Stage 02</span>
+<span class="font-label-sm text-label-sm text-outline">List II (State List) Subject</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">We need a little more information.</h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  In India, tenancy, rent control, and property eviction statutes operate under State legislation pursuant to Entry 18 of the State List (Seventh Schedule). To furnish exact statutory provisions, eviction timeframes, and statutory caps on security deposits, please specify your rental context.
+                </p>
+</div>
+</div>
+<!-- Zero Identity Data Badge -->
+<div class="flex items-center gap-space-md bg-secondary-fixed/30 rounded-lg p-space-md mt-space-xs">
+<span class="material-symbols-outlined text-secondary text-[24px] shrink-0">lock</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-secondary-fixed">Zero Identity Collection Guarantee</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">We strictly do not request, record, or track individual names, telephone numbers, Aadhaar, PAN, or exact residential addresses. Only legislative geography is processed.</span>
+</div>
+</div>
+<!-- Controlled Form Controls -->
+<form class="flex flex-col gap-space-xl mt-space-sm" id="clarificationForm" onsubmit="event.preventDefault();">
+<!-- Field 1: State / UT Selector -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-[15px] font-semibold text-primary flex items-center gap-space-xs" for="stateSelect">
+<span>1. Applicable State or Union Territory</span>
+<span class="text-error text-sm">*</span>
+</label>
+<span class="font-citation-code text-citation-code text-outline">Entry 18, List II</span>
+</div>
+<div class="relative">
+<select class="w-full bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg px-space-md py-3 appearance-none shadow-sm pr-10 focus:outline-none focus:ring-2 focus:ring-secondary/40 transition-all cursor-pointer" id="stateSelect">
+<option disabled="" selected="" value="">Select jurisdiction to bind applicable Rent Control Act...</option>
+<option data-act="Karnataka Rent Act, 1999" data-deposit="Max 2-3 months advance rent (standard custom &amp; Model Act)" data-notice="Minimum 1 full calendar month notice under registered tenancy; grounds under Sec 27 required for summary eviction." value="KA">Karnataka (Bengaluru, Mysuru, Hubballi...)</option>
+<option data-act="Maharashtra Rent Control Act, 1999" data-deposit="No statutory ceiling in Act, but subject to standard lease covenants (usually 2-6 months)" data-notice="90 days statutory notice for recovery of possession under Section 15(2); strictly barred without court decree." value="MH">Maharashtra (Mumbai, Pune, Nagpur...)</option>
+<option data-act="Delhi Rent Control Act, 1958 &amp; Transfer of Property Act" data-deposit="Subject to lease agreement; typical institutional norm 2 months" data-notice="15 days under Sec 106 TPA (month-to-month) or as stipulated in registered lease deed." value="DL">Delhi NCT</option>
+<option data-act="Tamil Nadu Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017" data-deposit="Capped at maximum three months rent under Section 8(1)" data-notice="One month prior written notice under Section 21; mandatory registration with Rent Authority." value="TN">Tamil Nadu (Chennai, Coimbatore...)</option>
+<option data-act="Uttar Pradesh Regulation of Urban Premises Tenancy Act, 2021" data-deposit="Maximum 2 months rent for residential tenancies (Section 11)" data-notice="Minimum 30 calendar days or contractually bound duration through Rent Tribunal." value="UP">Uttar Pradesh (Noida, Lucknow, Kanpur...)</option>
+<option data-act="Model Tenancy Act, 2021 (Central Policy Guidelines)" data-deposit="Cap of 2 months' rent for residential, 6 months for non-residential" data-notice="Mandatory 24-hour notice before premises entry; minimum 30 to 90 days eviction notice depending on registered clause." value="MTA">Central Model Tenancy Framework (General Principles)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Used solely to fetch the authoritative State Rent Act and High Court interpretations.</span>
+</div>
+<!-- Field 2: Tenancy Agreement Nature -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-[15px] font-semibold text-primary">
+                    2. Rental Agreement Execution Status
+                  </label>
+<span class="font-citation-code text-citation-code text-outline">Indian Registration Act s.17</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm" id="agreementTypeGroup">
+<label class="flex items-start gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer has-[:checked]:bg-secondary/10 has-[:checked]:shadow-sm">
+<input checked="" class="mt-1 accent-secondary" name="agreementType" type="radio" value="registered"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Registered Lease Deed (&gt;11 Months)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Formally registered with Sub-Registrar; governed by formal contractual breach provisions.</span>
+</div>
+</label>
+<label class="flex items-start gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer has-[:checked]:bg-secondary/10 has-[:checked]:shadow-sm">
+<input class="mt-1 accent-secondary" name="agreementType" type="radio" value="notarized"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Unregistered / Notarized (11-Month Stamp)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Common 11-month license agreement; governed by Transfer of Property Act Sec 106.</span>
+</div>
+</label>
+<label class="flex items-start gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer has-[:checked]:bg-secondary/10 has-[:checked]:shadow-sm">
+<input class="mt-1 accent-secondary" name="agreementType" type="radio" value="verbal"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Verbal or Informal Tenancy</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">No written deed executed; based on regular rent receipts or UPI bank records.</span>
+</div>
+</label>
+<label class="flex items-start gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer has-[:checked]:bg-secondary/10 has-[:checked]:shadow-sm">
+<input class="mt-1 accent-secondary" name="agreementType" type="radio" value="commercial"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Commercial / Non-Residential Shop</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Premises leased for retail, office, clinic, or business operational use.</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Field 3: Agreement Era / Law Regime -->
+<div class="flex flex-col gap-space-sm">
+<label class="font-headline-sm text-[15px] font-semibold text-primary">
+                  3. Tenancy Commencement Period
+                </label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<label class="flex items-center gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer has-[:checked]:bg-secondary/10">
+<input checked="" class="accent-secondary" name="tenancyEra" type="radio" value="post2021"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Post-2021 (Modern Tenancy Era)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Executed after Model Tenancy Reforms and state updates.</span>
+</div>
+</label>
+<label class="flex items-center gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer has-[:checked]:bg-secondary/10">
+<input class="accent-secondary" name="tenancyEra" type="radio" value="pre2021"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Prior to 2021 (Legacy Rent Control)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Subject to older statutory tenant protection doctrines.</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Field 4: Specific Dispute Focus (Checkboxes) -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-[15px] font-semibold text-primary">
+                    4. Specific Areas of Dispute (Optional - check all that apply)
+                  </label>
+<span class="font-label-sm text-label-sm text-outline">Refines Citation Depth</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<label class="flex items-start gap-space-sm p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer">
+<input checked="" class="mt-0.5 accent-secondary rounded" id="chkNotice" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Notice Period</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Eviction period &amp; notice clause legality</span>
+</div>
+</label>
+<label class="flex items-start gap-space-sm p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer">
+<input checked="" class="mt-0.5 accent-secondary rounded" id="chkDeposit" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Deposit Deductions</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Repairs, repainting &amp; wear vs damages</span>
+</div>
+</label>
+<label class="flex items-start gap-space-sm p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer">
+<input class="mt-0.5 accent-secondary rounded" id="chkSelfEviction" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Unilateral Eviction</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lockout, water/power cutoff safeguards</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Action Bar / Buttons -->
+<div class="pt-space-md flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md">
+<button class="inline-flex items-center justify-center gap-space-sm px-space-xl py-3 rounded-lg bg-secondary text-on-secondary hover:bg-secondary/90 transition-all font-label-md text-label-md font-semibold shadow-md active:scale-[0.98]" id="btnSubmitResolution" type="button">
+<span class="material-symbols-outlined text-[20px]">gavel</span>
+<span>Continue with Selected Details</span>
+</button>
+<button class="inline-flex items-center justify-center gap-space-xs px-space-lg py-3 rounded-lg bg-surface-container text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md font-medium" id="btnDefaultModel" type="button">
+<span class="material-symbols-outlined text-[18px]">policy</span>
+<span>Explain General Principles (MTA 2021)</span>
+</button>
+<button class="inline-flex items-center justify-center gap-space-xs px-space-md py-3 rounded-lg text-on-surface-variant hover:text-error transition-colors font-label-md text-label-md" type="button">
+<span>Cancel Inquiry</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Comparative Knowledge Breakdown Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">balance</span>
+<span class="font-headline-sm text-headline-sm text-primary">Why Context Dictates the Outcome in Indian Law</span>
+</div>
+<span class="font-citation-code text-citation-code text-outline">CONSTITUTION ART. 246</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Real estate tenancy disputes cannot be solved by a generic algorithmic reply because the Supreme Court of India recognizes state-level primacy over housing tenancies. Notice durations and deposit caps diverge significantly:
+            </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<!-- Karnataka Block -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-primary">Karnataka Jurisprudence</span>
+<span class="font-citation-code text-[11px] text-outline">Act 34 of 2001</span>
+</div>
+<div class="font-statutory-body text-statutory-body text-primary italic bg-surface-container-lowest p-space-sm rounded">
+                  “Under Section 27, landlords must establish bona fide requirement or explicit default before eviction; security deposit recovery can be challenged in Court of Small Causes.”
+                </div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bengaluru urban customary deposits (typically 5 to 10 months) face judicial review under consumer and contract doctrines.</span>
+</div>
+<!-- Maharashtra Block -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-primary">Maharashtra Jurisprudence</span>
+<span class="font-citation-code text-[11px] text-outline">Act XVIII of 2000</span>
+</div>
+<div class="font-statutory-body text-statutory-body text-primary italic bg-surface-container-lowest p-space-sm rounded">
+                  “Section 15 strictly prohibits institution of eviction suits until 90 days after service of notice demanding rent arrears; summary eviction under Chapter VIII has distinct competent authority protocols.”
+                </div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Notice requirements depend heavily on whether the document is stamped as a Leave &amp; License vs Lease Agreement.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Real-time Resolution & Unlock Preview (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg lg:sticky lg:top-20">
+<!-- Dynamic Unlock Preview Box -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Dynamic Dossier Preview</span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary" id="previewTitle">Karnataka Tenancy Framework</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant" id="previewAct">Karnataka Rent Act, 1999 (Act 34 of 2001)</span>
+</div>
+<!-- Visual Progress Meter -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-md rounded-lg">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Context Specificity</span>
+<span class="text-secondary font-bold" id="specificityPercent">85% Complete</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full transition-all duration-300" id="specificityBar" style="width: 85%"></div>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Ready to cite specific High Court precedents once confirmed.</span>
+</div>
+<!-- Instant Statute Highlights (Reflected dynamically) -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-start gap-space-sm p-space-sm rounded bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px] text-primary mt-0.5">schedule</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Notice Requirement</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="previewNotice">Minimum 1 full calendar month notice under registered tenancy; grounds under Sec 27 required for summary eviction.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px] text-primary mt-0.5">account_balance_wallet</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Security Deposit Ceiling</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="previewDeposit">Max 2-3 months advance rent (standard custom &amp; Model Act).</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px] text-primary mt-0.5">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Protection Against Self-Help Eviction</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cutting off water, electricity, or physical lockouts is a cognizable civil offence under statutory rent laws.</span>
+</div>
+</div>
+</div>
+<!-- Statutory Blockquote snippet -->
+<div class="p-space-md rounded-lg bg-[#FDFBF7] shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-on-tertiary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>Statutory Sample Extract</span>
+</div>
+<p class="font-statutory-body text-statutory-body text-primary italic" id="previewStatuteQuote">
+                “No order for the recovery of possession of any premises shall be made by the Court in favour of the landlord against a tenant save as provided in this chapter...”
+              </p>
+<span class="font-citation-code text-citation-code text-on-surface-variant pt-1">SEC 27(1), KARNATAKA RENT ACT</span>
+</div>
+<!-- Instant Citation Chips -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Referenced Authorities</span>
+<div class="flex flex-wrap gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-2 py-1 rounded bg-surface-container text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[14px]">assured_workload</span>
+<span>AIR 2021 SC 1422</span>
+</span>
+<span class="inline-flex items-center gap-space-xs px-2 py-1 rounded bg-surface-container text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[14px]">description</span>
+<span>TPA 1882 Sec 106</span>
+</span>
+<span class="inline-flex items-center gap-space-xs px-2 py-1 rounded bg-surface-container text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[14px]">account_balance</span>
+<span>High Court Ruling</span>
+</span>
+</div>
+</div>
+</div>
+<!-- NALSA Legal Aid Support Card -->
+<div class="rounded-xl bg-primary text-on-primary p-space-lg flex flex-col gap-space-md shadow-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-on-secondary shrink-0">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold">Immediate Landlord Harassment?</span>
+<span class="font-citation-code text-[11px] text-primary-fixed-dim">ARTICLE 39A LEGAL ACCESS</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">
+              If your landlord has arbitrarily disconnected water, electricity, or threatened forced dispossession without court decree, contact the Legal Services Authority immediately for an emergency injunction order.
+            </p>
+<div class="flex items-center justify-between pt-space-xs">
+<a class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md font-bold hover:bg-surface-bright transition-colors" href="tel:15100">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>Dial 15100 Free</span>
+</a>
+<span class="font-citation-code text-citation-code text-surface-tint">NALSA / DLSA Desk</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const stateSelect = document.getElementById('stateSelect');
+    const previewTitle = document.getElementById('previewTitle');
+    const previewAct = document.getElementById('previewAct');
+    const previewNotice = document.getElementById('previewNotice');
+    const previewDeposit = document.getElementById('previewDeposit');
+    const specificityPercent = document.getElementById('specificityPercent');
+    const specificityBar = document.getElementById('specificityBar');
+    const btnSubmit = document.getElementById('btnSubmitResolution');
+    const btnModel = document.getElementById('btnDefaultModel');
+
+    // Pre-populate with Karnataka for initial authoritative UI display
+    stateSelect.value = 'KA';
+
+    stateSelect.addEventListener('change', function() {
+      const selectedOption = stateSelect.options[stateSelect.selectedIndex];
+      const stateName = selectedOption.text.split('(')[0].trim();
+      const act = selectedOption.getAttribute('data-act');
+      const deposit = selectedOption.getAttribute('data-deposit');
+      const notice = selectedOption.getAttribute('data-notice');
+
+      previewTitle.textContent = stateName + ' Tenancy Framework';
+      previewAct.textContent = act;
+      previewNotice.textContent = notice;
+      previewDeposit.textContent = deposit;
+      
+      specificityPercent.textContent = '100% Resolved';
+      specificityBar.style.width = '100%';
+    });
+
+    btnModel.addEventListener('click', function() {
+      stateSelect.value = 'MTA';
+      stateSelect.dispatchEvent(new Event('change'));
+    });
+
+    btnSubmit.addEventListener('click', function() {
+      if (!stateSelect.value) {
+        stateSelect.focus();
+        stateSelect.classList.add('ring-2', 'ring-error');
+        setTimeout(() => stateSelect.classList.remove('ring-2', 'ring-error'), 1800);
+        return;
+      }
+      
+      const originalText = btnSubmit.innerHTML;
+      btnSubmit.innerHTML = `<span class="material-symbols-outlined text-[20px] animate-spin">refresh</span><span>Compiling Statutory Analysis...</span>`;
+      btnSubmit.disabled = true;
+      
+      setTimeout(() => {
+        btnSubmit.innerHTML = `<span class="material-symbols-outlined text-[20px]">check_circle</span><span>Jurisdiction Attached (Proceeding)</span>`;
+        btnSubmit.classList.replace('bg-secondary', 'bg-primary');
+      }, 900);
+    });
+  })();
+</script></main><footer class="w-full bg-surface-container-low shadow-[0_-1px_6px_rgba(20,43,74,0.02)] mt-space-2xl"><div class="max-w-7xl mx-auto px-margin py-space-xl flex flex-col gap-space-lg"><div class="p-space-md rounded-xl bg-surface-container border-l-4 border-on-tertiary-container flex items-start gap-space-md"><span class="material-symbols-outlined text-on-tertiary-container shrink-0 text-[20px] mt-0.5">shield</span><div class="flex flex-col gap-space-xs"><p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-wider font-semibold">Statutory Disclosure &amp; BCI Compliance</p><p class="font-body-sm text-body-sm text-on-surface-variant">NyayaGuide is an automated civic-technology legal literacy tool, engineered to explain Indian statutory frameworks in plain language. Under the Advocates Act, 1961 and the Bar Council of India Rules, this platform strictly provides general legal information and procedural literacy; it does not constitute legal counsel, formal attorney-client representation, or judicial advice. For legal grievances, consult an enrolled advocate or contact your nearest District Legal Services Authority (DLSA) via the National Legal Services Authority (NALSA) emergency helpline 15100.</p></div></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-md pt-space-md text-on-surface-variant font-body-sm text-body-sm"><div class="flex flex-wrap items-center gap-space-md font-citation-code text-citation-code"><span class="text-primary font-semibold">NyayaGuide Open Civic Infrastructure</span><span>•</span><span>Constitution of India</span><span>•</span><span>Bharatiya Nyaya Sanhita (BNS)</span><span>•</span><span>NALSA Partner Node</span></div><div class="flex items-center gap-space-lg font-label-sm text-label-sm"><a class="hover:text-on-surface transition-colors" href="#">Civic Data Policy</a><a class="hover:text-on-surface transition-colors" href="#">Ethical Guardrails</a><a class="hover:text-on-surface transition-colors" href="#">Grievance Redressal</a></div></div><div class="text-center md:text-left font-body-sm text-body-sm text-outline-variant">© 2024 NyayaGuide Initiative. Empowering citizens under Article 39A of the Constitution of India. All rights reserved.</div></div></footer></body></html>

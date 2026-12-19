@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container-low": "#f2f4f7", "on-error": "#ffffff", "on-background": "#191c1e", "secondary": "#006a63", "surface-variant": "#e0e3e6", "inverse-surface": "#2d3133", "on-primary": "#ffffff", "on-secondary-fixed": "#00201d", "on-tertiary-fixed": "#2a1800", "primary-container": "#142b4a", "error": "#ba1a1a", "error-container": "#ffdad6", "surface": "#f7f9fc", "surface-container-high": "#e6e8eb", "on-surface": "#191c1e", "tertiary-fixed-dim": "#ffb959", "on-tertiary-container": "#c6841d", "inverse-primary": "#b2c7ee", "surface-container-highest": "#e0e3e6", "secondary-fixed-dim": "#80d5cb", "on-tertiary": "#ffffff", "surface-container": "#eceef1", "on-primary-fixed-variant": "#324768", "on-tertiary-fixed-variant": "#643f00", "background": "#f7f9fc", "on-secondary": "#ffffff", "on-primary-fixed": "#021c3a", "primary": "#001632", "primary-fixed": "#d5e3ff", "tertiary-fixed": "#ffddb6", "tertiary": "#221300", "on-surface-variant": "#44474e", "outline-variant": "#c4c6ce", "secondary-container": "#99efe5", "surface-bright": "#f7f9fc", "inverse-on-surface": "#eff1f4", "primary-fixed-dim": "#b2c7ee", "surface-container-lowest": "#ffffff", "surface-dim": "#d8dadd", "outline": "#74777e", "on-secondary-fixed-variant": "#00504a", "secondary-fixed": "#9cf2e8", "tertiary-container": "#3e2500", "on-secondary-container": "#006f67", "on-error-container": "#93000a", "surface-tint": "#4a5f81", "on-primary-container": "#7d93b7" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-mobile": "1rem", "gutter": "1.5rem", "margin": "2.5rem", "space-md": "1rem", "margin-mobile": "1rem", "space-xl": "2rem", "space-xs": "0.25rem", "space-2xl": "3rem", "space-lg": "1.5rem", "space-sm": "0.5rem" }, fontFamily: { "label-sm": ["Inter"], "citation-code": ["JetBrains Mono"], "statutory-body": ["\"Source Serif 4\""], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-md": ["Inter"], "body-md": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "body-sm": ["Inter"] }, fontSize: { "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "600" }], "citation-code": ["12px", { lineHeight: "16px", fontWeight: "500" }], "statutory-body": ["15px", { lineHeight: "24px", letterSpacing: "0.01em", fontWeight: "400" }], "headline-sm": ["18px", { lineHeight: "24px", letterSpacing: "-0.005em", fontWeight: "600" }], "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "26px", fontWeight: "400" }], "headline-lg-mobile": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-xl-mobile": ["30px", { lineHeight: "38px", letterSpacing: "-0.015em", fontWeight: "700" }], "label-md": ["13px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "500" }], "body-md": ["14px", { lineHeight: "22px", fontWeight: "400" }], "headline-xl": ["40px", { lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-sm": ["12px", { lineHeight: "18px", fontWeight: "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(20,43,74,0.06)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-[0_2px_8px_rgba(0,22,50,0.18)]"><span class="material-symbols-outlined text-[22px]">balance</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">Nyaya<span class="text-secondary">Guide</span></span><span class="font-citation-code text-citation-code px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant">v2.4</span></div><span class="font-label-sm text-[10px] uppercase tracking-wider text-on-surface-variant">Judicial Intelligence Interface</span></div></a><div class="hidden xl:flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-citation-code text-citation-code text-on-surface-variant">India Code &amp; Gazette Synced</span></div></div><nav class="hidden lg:flex items-center gap-space-xs p-1 rounded-lg bg-surface-container-low" data-active-classes="bg-surface-container text-primary font-semibold rounded-lg"><a class="px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="ask-nyayaguide" href="#">Ask NyayaGuide</a><a class="px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Browse Laws</a><a class="px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:flex items-center gap-space-xs px-3 py-1.5 rounded-lg bg-error-container text-on-error-container hover:bg-error/15 transition-colors" href="tel:15100"><span class="material-symbols-outlined text-[16px]">support_agent</span><span class="font-label-sm text-label-sm">NALSA Legal Aid 15100</span></a><div class="flex items-center p-0.5 rounded-lg bg-surface-container-low text-on-surface-variant"><button class="px-2 py-1 rounded font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-[0_1px_3px_rgba(20,43,74,0.05)]" type="button">EN</button><button class="px-2 py-1 rounded font-label-sm text-label-sm hover:text-on-surface transition-colors" type="button">हिन्दी</button></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-140px)]"><div class="flex flex-col w-full">
+<!-- Top Atmospheric Gradient Canvas -->
+<div class="relative w-full bg-gradient-to-b from-surface-container-low via-surface to-surface pb-space-2xl">
+<!-- Outer Container -->
+<div class="max-w-7xl mx-auto px-margin-mobile sm:px-margin pt-space-lg flex flex-col gap-space-xl">
+<!-- BREADCRUMB & METADATA TRACK -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<nav class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px] text-secondary">balance</span>
+            Ask NyayaGuide
+          </a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary transition-colors font-citation-code text-citation-code" href="#">Docket #NYA-2025-4819</a>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-semibold">Citation &amp; Source Transparency</span>
+</nav>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span>
+            Cryptographic Integrity Audit: OK
+          </span>
+<span class="font-citation-code text-citation-code px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">
+            SHA-256: 4f8a…92c1
+          </span>
+</div>
+</div>
+<!-- MAIN PAGE HEADER -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="inline-flex items-center gap-2 text-secondary font-label-sm text-label-sm tracking-wider uppercase">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+            Article 39A Judicial Transparency Pipeline
+          </div>
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight">
+            Sources used for this answer
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Review the authoritative legal enactments, official gazettes, and binding administrative instructions that grounded Docket <span class="font-citation-code text-citation-code text-primary font-semibold">#NYA-2025-4819</span>. Every citation is verifiable directly against India Code and central digital repositories.
+          </p>
+</div>
+<!-- Action Header Buttons -->
+<div class="flex flex-wrap sm:flex-nowrap items-center gap-space-sm shrink-0">
+<button class="inline-flex items-center gap-2 px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-primary shadow-sm hover:bg-surface-container transition-colors font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            Return to AI Answer
+          </button>
+<button class="inline-flex items-center gap-2 px-space-md py-2.5 rounded-lg bg-secondary text-on-secondary shadow-md hover:opacity-90 transition-opacity font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+            Export Citation Dossier (PDF)
+          </button>
+</div>
+</div>
+<!-- QUERY CONTEXT BANNER -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary"></div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs flex-1">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase px-2 py-0.5 rounded bg-primary text-on-primary">
+                Citizen Inquiry Under Review
+              </span>
+<span class="flex items-center gap-1 font-citation-code text-citation-code text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                08 Feb 2025, 14:22 IST
+              </span>
+<span class="flex items-center gap-1 font-citation-code text-citation-code text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">public</span>
+                Jurisdiction: Central (All India)
+              </span>
+</div>
+<p class="font-headline-sm text-headline-sm text-primary mt-1">
+              “Can traffic police physically seize my original driving licence if I show it on DigiLocker or mParivahan app?”
+            </p>
+</div>
+<!-- Quick Stat Badge Group -->
+<div class="flex items-center gap-space-sm shrink-0 bg-surface-container-low px-space-md py-space-sm rounded-lg">
+<div class="w-10 h-10 rounded-full bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">policy</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary">3 of 3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Grounded Statutory Sources</span>
+</div>
+</div>
+</div>
+</div>
+<!-- MULTI-METRIC AUDIT SUMMARY BAR -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Metric 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Grounding Integrity</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">fact_check</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary">100% Verified</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3 of 3 Sources Grounded against Official Gazettes</p>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-1.5 overflow-hidden">
+<div class="bg-secondary h-full rounded-full w-full"></div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Legislative Status</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">gavel</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary">All In-Force</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Operative &amp; Unrepealed (Current Law 2024–2025)</p>
+</div>
+<div class="flex items-center gap-1 font-citation-code text-citation-code text-secondary font-medium">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Zero Superseded Rules
+          </div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Doctrinal Distribution</span>
+<span class="material-symbols-outlined text-on-tertiary-container text-[20px]">account_tree</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary">3 Legal Layers</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1 Subordinate Rule, 1 Act, 1 Directive</p>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-2 rounded bg-primary"></span>
+<span class="w-3 h-2 rounded bg-secondary"></span>
+<span class="w-3 h-2 rounded bg-on-tertiary-container"></span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">Constitutional Hierarchy</span>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">E-Gazette Sync</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">cloud_sync</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary font-citation-code text-[18px]">Synced Today</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mirror: India Code &amp; e-Gazette (egazette.gov.in)</p>
+</div>
+<div class="font-citation-code text-citation-code text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Node: DEL-NIC-04
+          </div>
+</div>
+</div>
+<!-- MAIN CITATION DOSSIER LIST -->
+<div class="flex flex-col gap-space-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-citation-code text-citation-code font-bold">
+              01
+            </span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+              Codified Statutory Instruments
+            </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline-block">
+            Ranked by Legal Supremacy &amp; Direct Applicability
+          </span>
+</div>
+<!-- ================= CARD 1 ================= -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg relative overflow-hidden transition-all duration-200">
+<div class="absolute top-0 left-0 right-0 h-1 bg-secondary"></div>
+<!-- Card Header / Taxonomy -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-primary text-on-primary font-semibold">
+                  Primary Statutory Rule
+                </span>
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-secondary/15 text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                  Gazette Verified
+                </span>
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-surface-container text-on-surface-variant font-medium">
+                  Active In Force
+                </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                  G.S.R. 1081(E) • Pt. II Sec. 3(i)
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mt-1">
+                Central Motor Vehicles Rules, 1989 — Rule 139
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Production of licence and certificate of registration in physical or electronic form
+              </p>
+</div>
+<!-- Authority Seal Badge -->
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-sm rounded-lg shrink-0">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary">MoRTH</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Govt. of India</span>
+</div>
+</div>
+</div>
+<!-- Metadata Spec Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md p-space-md rounded-lg bg-surface-container-low font-body-sm text-body-sm">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Parent Statute</span>
+<span class="font-semibold text-primary">Motor Vehicles Act, 1988</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">(Act No. 59 of 1988, § 130)</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Publication Date</span>
+<span class="font-semibold text-primary">02 November 2018</span>
+<span class="font-citation-code text-citation-code text-secondary block">Effective: Same Day</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Jurisdiction</span>
+<span class="font-semibold text-primary">Pan-India (Central Rules)</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">Binding across 28 States &amp; 8 UTs</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Primary Repository</span>
+<span class="font-semibold text-primary">MoRTH Subordinate Registry</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">e-Gazette ID: 2018-GSR-1081E</span>
+</div>
+</div>
+<!-- VERBATIM EVIDENCE EXCERPT (Statutory Blockquote) -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">menu_book</span>
+                Verbatim Codified Retrieval (India Code Repository)
+              </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                Snippet Hash: #snip-cmvr-139-p2
+              </span>
+</div>
+<!-- Parchment-toned legal blockquote -->
+<div class="relative p-space-md rounded-lg bg-[#FDFBF7] shadow-inner">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-[#E9A23B] rounded-l-lg"></div>
+<p class="font-statutory-body text-statutory-body text-on-surface italic pl-space-xs leading-relaxed">
+                “The driver or a conductor with licence may produce in physical or electronic form, within fifteen days from the date of demand: <mark class="bg-secondary-fixed text-on-secondary-fixed not-italic font-medium px-1 rounded">provided that if any document is produced in electronic form through the DigiLocker or mParivahan mobile application, the same shall be treated as equivalent to physical production of documents</mark> and <mark class="bg-tertiary-fixed text-on-tertiary-fixed not-italic font-medium px-1 rounded">enforcement officers shall not demand physical documents</mark> if valid electronic records are made available.”
+              </p>
+<div class="mt-space-md pt-space-sm flex flex-wrap items-center justify-between gap-space-sm font-citation-code text-citation-code text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span>Extract from: The Gazette of India, Extraordinary, Part II—Section 3—Sub-section (i)</span>
+<span>•</span>
+<span>Notification No. RT-11012/02/2018-MVL</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">done_all</span> Exact Phrase Matched (0.98 Cosine Similarity)
+                </div>
+</div>
+</div>
+</div>
+<!-- SOURCE VALIDATION STATUS BAR -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md flex-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">lock</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Gazette Ingestion</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Cryptographically Signed</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">account_tree</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Statutory Linkage</span>
+<span class="font-label-md text-label-md text-primary font-semibold">MVA 1988 Sec 130</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">event_available</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Effective Validity</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Confirmed 02 Nov 2018</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Concordance</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Current (No overrides)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CARD ACTIONS -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                Open Official Gazette (PDF)
+              </a>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+                Copy Bluebook / Indian Law Citation
+              </button>
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+                View Full Legal Section in Statute Reader
+              </a>
+</div>
+<button class="inline-flex items-center gap-1 text-on-surface-variant hover:text-error transition-colors font-label-sm text-label-sm" type="button">
+<span class="material-symbols-outlined text-[15px]">flag</span>
+              Report Citation Discrepancy
+            </button>
+</div>
+</article>
+<!-- ================= CARD 2 ================= -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg relative overflow-hidden transition-all duration-200">
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+<!-- Card Header / Taxonomy -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-primary-container text-on-primary-container font-semibold">
+                  Parliamentary Central Act
+                </span>
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-secondary/15 text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                  India Code Verified
+                </span>
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-surface-container text-on-surface-variant font-medium">
+                  Active In Force
+                </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                  Act No. 21 of 2000 • Parliament of India
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mt-1">
+                Information Technology Act, 2000 — Section 4
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Legal recognition of electronic records (Equivalence Doctrine)
+              </p>
+</div>
+<!-- Authority Seal Badge -->
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-sm rounded-lg shrink-0">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Parliament / MeitY</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Union Legislature</span>
+</div>
+</div>
+</div>
+<!-- Metadata Spec Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md p-space-md rounded-lg bg-surface-container-low font-body-sm text-body-sm">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Enactment Section</span>
+<span class="font-semibold text-primary">Section 4 (Chapter II)</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">Codified per Act 10 of 2009</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Enactment Date</span>
+<span class="font-semibold text-primary">09 June 2000</span>
+<span class="font-citation-code text-citation-code text-secondary block">Effective: 17 Oct 2000</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Territorial Extent</span>
+<span class="font-semibold text-primary">Extends to whole of India</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">Extra-territorial application § 75</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">India Code Identifier</span>
+<span class="font-semibold text-primary">IND-ACT-2000-021</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">Ministry of Electronics &amp; IT</span>
+</div>
+</div>
+<!-- VERBATIM EVIDENCE EXCERPT -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">menu_book</span>
+                Verbatim Legislative Text (India Code Digital Portal)
+              </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                Snippet Hash: #snip-itact-sec4
+              </span>
+</div>
+<div class="relative p-space-md rounded-lg bg-[#FDFBF7] shadow-inner">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-[#E9A23B] rounded-l-lg"></div>
+<p class="font-statutory-body text-statutory-body text-on-surface italic pl-space-xs leading-relaxed">
+                “Where any law provides that information or any other matter shall be in writing or in the typewritten or printed form, then, notwithstanding anything contained in such law, <mark class="bg-secondary-fixed text-on-secondary-fixed not-italic font-medium px-1 rounded">such requirement shall be deemed to have been satisfied if such information or matter is rendered or made available in an electronic form</mark>; and accessible so as to be usable for a subsequent reference.”
+              </p>
+<div class="mt-space-md pt-space-sm flex flex-wrap items-center justify-between gap-space-sm font-citation-code text-citation-code text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span>Source: The Gazette of India, Extraordinary, Part II—Section 1</span>
+<span>•</span>
+<span>Enacted by the Parliament of the Republic of India</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">done_all</span> Non-obstante Statutory Mandate
+                </div>
+</div>
+</div>
+</div>
+<!-- SOURCE VALIDATION STATUS BAR -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md flex-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Gazette Ingestion</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Approved &amp; Cataloged</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">dns</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Digital Repository</span>
+<span class="font-label-md text-label-md text-primary font-semibold">India Code (IND-ACT-2000-021)</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">schedule</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Effective Validity</span>
+<span class="font-label-md text-label-md text-primary font-semibold">In Force (17 Oct 2000)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CARD ACTIONS -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                Open Official India Code Entry
+              </a>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+                Copy Citation
+              </button>
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+                View Full Section
+              </a>
+</div>
+<button class="inline-flex items-center gap-1 text-on-surface-variant hover:text-error transition-colors font-label-sm text-label-sm" type="button">
+<span class="material-symbols-outlined text-[15px]">flag</span>
+              Report Citation Discrepancy
+            </button>
+</div>
+</article>
+<!-- ================= CARD 3 ================= -->
+<article class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg relative overflow-hidden transition-all duration-200">
+<div class="absolute top-0 left-0 right-0 h-1 bg-on-tertiary-container"></div>
+<!-- Card Header / Taxonomy -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed font-semibold">
+                  Executive Direction / Binding SOP
+                </span>
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-secondary/15 text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                  MoRTH Advisory
+                </span>
+<span class="px-2.5 py-0.5 rounded font-label-sm text-label-sm bg-surface-container text-on-surface-variant font-medium">
+                  Active Directorial Mandate
+                </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                  RT-11036/64/2017-MVL
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mt-1">
+                MoRTH Advisory Circular — RT-11036/64/2017-MVL
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Acceptance of Driving Licence, Registration Certificate and other transport documents presented in electronic form via DigiLocker / mParivahan
+              </p>
+</div>
+<!-- Authority Seal Badge -->
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-sm rounded-lg shrink-0">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Joint Secy (Transport)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">To all DGPs of States/UTs</span>
+</div>
+</div>
+</div>
+<!-- Metadata Spec Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md p-space-md rounded-lg bg-surface-container-low font-body-sm text-body-sm">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Administrative Subordination</span>
+<span class="font-semibold text-primary">Rule 139 CMVR, 1989</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">Procedural SOP for Field Police</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Dispatch Date</span>
+<span class="font-semibold text-primary">17 December 2018</span>
+<span class="font-citation-code text-citation-code text-secondary block">Effective: Immediate</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Addressees</span>
+<span class="font-semibold text-primary">All State/UT Transport Secs</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">DGPs, Police Commissioners</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">MoRTH File Ref</span>
+<span class="font-semibold text-primary">MVL / Electronic Documents</span>
+<span class="font-citation-code text-citation-code text-on-surface-variant block">morth.nic.in/circulars</span>
+</div>
+</div>
+<!-- VERBATIM EVIDENCE EXCERPT -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">menu_book</span>
+                Verbatim Executive Circular Text (Official MoRTH Portal)
+              </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">
+                Snippet Hash: #snip-morth-circ-2018-p4
+              </span>
+</div>
+<div class="relative p-space-md rounded-lg bg-[#FDFBF7] shadow-inner">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-[#E9A23B] rounded-l-lg"></div>
+<p class="font-statutory-body text-statutory-body text-on-surface italic pl-space-xs leading-relaxed">
+                “It is reiterated that <mark class="bg-secondary-fixed text-on-secondary-fixed not-italic font-medium px-1 rounded">production of documents in electronic form through DigiLocker or mParivahan apps is at par with physical documents</mark>. Enforcement authorities <mark class="bg-tertiary-fixed text-on-tertiary-fixed not-italic font-medium px-1 rounded">shall not impound the physical documents</mark> if the details are verified through the digital application or mParivahan database; and an electronic record of offence may be captured via the eChallan portal without physical custody.”
+              </p>
+<div class="mt-space-md pt-space-sm flex flex-wrap items-center justify-between gap-space-sm font-citation-code text-citation-code text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span>Signatory: Joint Secretary to the Government of India</span>
+<span>•</span>
+<span>MoRTH Transport Wing Directive</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">done_all</span> Operative Executive Precedent
+                </div>
+</div>
+</div>
+</div>
+<!-- SOURCE VALIDATION STATUS BAR -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md flex-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Gazette Ingestion</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Approved MoRTH Circular</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">link</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Statutory Linkage</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Directly linked to Rule 139 CMVR</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">mark_email_read</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Effective Validity</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Dispatched (17 Dec 2018)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CARD ACTIONS -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                Open MoRTH Portal Document
+              </a>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+                Copy Citation
+              </button>
+</div>
+<button class="inline-flex items-center gap-1 text-on-surface-variant hover:text-error transition-colors font-label-sm text-label-sm" type="button">
+<span class="material-symbols-outlined text-[15px]">flag</span>
+              Report Citation Discrepancy
+            </button>
+</div>
+</article>
+</div>
+<!-- VISUAL ANCHOR: CITATION GRAPH & JURISDICTION MAP -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg items-stretch">
+<!-- Left: Legal Citation Grounding Graph (SVG visual) -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">account_tree</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Synthesised Citation Precedence Graph</h3>
+</div>
+<span class="font-citation-code text-citation-code text-on-surface-variant">Docket #NYA-2025-4819 Tree</span>
+</div>
+<!-- Inline Technical SVG Visualization of Legal Flow -->
+<div class="w-full bg-surface-container-low rounded-lg p-space-md overflow-x-auto">
+<svg class="w-full min-w-[560px] h-48 text-on-surface" fill="none" viewbox="0 0 700 180" xmlns="http://www.w3.org/2000/svg">
+<!-- Defs -->
+<defs>
+<lineargradient id="gradAct" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#001632"></stop>
+<stop offset="100%" stop-color="#142b4a"></stop>
+</lineargradient>
+<lineargradient id="gradRule" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#006a63"></stop>
+<stop offset="100%" stop-color="#00504a"></stop>
+</lineargradient>
+<lineargradient id="gradAnswer" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#3e2500"></stop>
+<stop offset="100%" stop-color="#643f00"></stop>
+</lineargradient>
+</defs>
+<!-- Connectors -->
+<path d="M 180 45 C 240 45, 240 90, 300 90" stroke="#74777e" stroke-dasharray="4 4" stroke-width="2"></path>
+<path d="M 180 135 C 240 135, 240 90, 300 90" stroke="#74777e" stroke-dasharray="4 4" stroke-width="2"></path>
+<path d="M 440 90 L 520 90" stroke="#006a63" stroke-width="2.5"></path>
+<!-- Node 1: IT Act 2000 (Top Left) -->
+<rect fill="url(#gradAct)" height="50" rx="6" width="160" x="20" y="20"></rect>
+<text fill="#ffffff" font-family="Plus Jakarta Sans" font-size="12" font-weight="700" x="32" y="42">IT Act, 2000 § 4</text>
+<text fill="#d5e3ff" font-family="Inter" font-size="10" x="32" y="58">Deemed Equivalence Principle</text>
+<!-- Node 2: MoRTH Advisory (Bottom Left) -->
+<rect fill="#eceef1" height="50" rx="6" width="160" x="20" y="110"></rect>
+<text fill="#001632" font-family="Plus Jakarta Sans" font-size="12" font-weight="700" x="32" y="132">MoRTH Advisory (2018)</text>
+<text fill="#44474e" font-family="Inter" font-size="10" x="32" y="148">Field Police Operational SOP</text>
+<!-- Node 3: Rule 139 CMVR (Center Primary) -->
+<rect fill="url(#gradRule)" height="50" rx="6" width="150" x="300" y="65"></rect>
+<text fill="#ffffff" font-family="Plus Jakarta Sans" font-size="12" font-weight="700" x="312" y="87">Rule 139 CMVR</text>
+<text fill="#99efe5" font-family="Inter" font-size="10" x="312" y="103">Substantive Prohibition</text>
+<!-- Node 4: AI Answer Verified Docket (Right) -->
+<rect fill="url(#gradAnswer)" height="50" rx="6" width="160" x="520" y="65"></rect>
+<text fill="#ffffff" font-family="Plus Jakarta Sans" font-size="12" font-weight="700" x="532" y="87">Verified Legal Ratio</text>
+<text fill="#ffddb6" font-family="Inter" font-size="10" x="532" y="103">“Seizure Unlawful”</text>
+</svg>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs font-citation-code text-citation-code text-on-surface-variant">
+<span>Root Validation: Parliament of India</span>
+<span>Subordinate Codification: Gazette of India</span>
+<span>Target Output: Non-contradictory civic advice</span>
+</div>
+</div>
+<!-- Right: Real-time Gazette Server Status / Geo Context -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Repository Status</span>
+<span class="flex items-center gap-1 font-citation-code text-citation-code text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Live Telemetry
+            </span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between p-space-sm rounded bg-surface-container-low font-body-sm text-body-sm">
+<span class="text-primary font-medium">India Code API</span>
+<span class="font-citation-code text-citation-code text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> 200 OK (84ms)
+              </span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded bg-surface-container-low font-body-sm text-body-sm">
+<span class="text-primary font-medium">e-Gazette NIC Server</span>
+<span class="font-citation-code text-citation-code text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> 200 OK (112ms)
+              </span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded bg-surface-container-low font-body-sm text-body-sm">
+<span class="text-primary font-medium">MoRTH Digital Circulars</span>
+<span class="font-citation-code text-citation-code text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> 200 OK (62ms)
+              </span>
+</div>
+</div>
+<!-- Territorial Authority Visual Preview -->
+<div class="relative rounded-lg overflow-hidden h-28 bg-surface-container flex items-center justify-center p-space-md text-center">
+<div class="absolute inset-0 bg-cover bg-center opacity-20" data-location="Supreme Court of India, New Delhi" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlchdXlBM44Mr17vweb9IqeGh6bPG7cXCeLYS9vaiFnOPqoJiK_ncNZf_lzY0STsfuHVQPN5la1lkIcZdsZFfuhdtITki99Eanze6ZteVsRKN2stPWKrYqAn6PEjvGMbLuN3pxJ8wxw_seQ3ef-o2-ucEkdn8ah083Dg3yc-HzdKmpYb-5nLWvLiaRR5UEhwwlr-ePOowuEqx995mj4gE-nd5ofyCEKA7OQMf2C3un')"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-[24px]">flag</span>
+<span class="font-headline-sm text-headline-sm text-primary">All India Territorial Scope</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Validated for all State Police forces</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= TRANSPARENCY EDGE STATES & FAIL-SAFES ================= -->
+<div class="flex flex-col gap-space-lg pt-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high text-primary flex items-center justify-center font-citation-code text-citation-code font-bold">
+              02
+            </span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+              Transparency Edge Cases &amp; Integrity Controls
+            </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">System Architectural Resilience</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- EDGE STATE 1: Broken / Temporarily Unreachable Government Server -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between gap-space-md relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error"></div>
+<div class="flex flex-col gap-space-xs pl-space-xs">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded font-label-sm text-label-sm bg-error-container text-on-error-container font-semibold">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                  Host Unreachable Handling
+                </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">HTTP 503 Fallback</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-1">
+                Official Source Temporarily Unreachable from Government Host
+              </h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                When official government endpoints (like <span class="font-citation-code text-citation-code">egazette.gov.in</span>) experience server timeouts or gateway errors, NyayaGuide automatically switches to verified, cryptographically signed offline snapshots.
+              </p>
+</div>
+<!-- Ingestion Fallback Drawer -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs ml-space-xs">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]">cloud_done</span>
+                  Local Cryptographic Snapshot Active
+                </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">Archived 01 Feb 2025</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Integrity validated via SHA-256 digest: <code class="font-citation-code text-citation-code bg-surface-container px-1 py-0.5 rounded">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>. Citizen advice is never stalled by state web outages.
+              </p>
+</div>
+<div class="flex items-center justify-between pl-space-xs">
+<button class="inline-flex items-center gap-1 text-primary hover:text-secondary font-label-md text-label-md font-semibold transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">history</span>
+                Inspect Cache Provenance
+              </button>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Automatic Mirror: NIC Del 2</span>
+</div>
+</div>
+<!-- EDGE STATE 2: Zero Statutory Grounding Refusal State -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between gap-space-md relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-on-tertiary-container"></div>
+<div class="flex flex-col gap-space-xs pl-space-xs">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed font-semibold">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+                  Zero-Hallucination Guardrail
+                </span>
+<span class="font-citation-code text-citation-code text-on-surface-variant">Strict Grounding Rule</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-1">
+                Zero Source Fallback: Refusal to Fabricate
+              </h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                If an inquiry cannot be anchored directly into an enacted Parliamentary Statute, Gazette Notification, or Supreme Court ratio decidendi, NyayaGuide <span class="font-semibold text-primary">refuses synthesis</span>.
+              </p>
+</div>
+<!-- Ingestion Fallback Drawer -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs ml-space-xs">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-on-tertiary-container text-[16px]">support_agent</span>
+                  Procedural Escalation Routing
+                </span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Free Legal Aid (Art. 39A)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Instead of generating speculative probabilities, citizens are routed directly to NALSA’s National Legal Aid Helpline <span class="font-citation-code text-citation-code font-bold text-primary">15100</span> or their District Legal Services Authority (DLSA).
+              </p>
+</div>
+<div class="flex items-center justify-between pl-space-xs">
+<a class="inline-flex items-center gap-1 text-primary hover:text-secondary font-label-md text-label-md font-semibold transition-colors" href="tel:15100">
+<span class="material-symbols-outlined text-[16px]">call</span>
+                Dial NALSA Helpline (15100)
+              </a>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Constitutional Right to Counsel</span>
+</div>
+</div>
+</div>
+</div>
+<!-- LEGAL TRANSPARENCY PLEDGE & CITIZEN RECOURSE BANNER -->
+<div class="rounded-xl bg-primary text-on-primary p-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg shadow-md mt-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px] text-secondary-fixed">verified_user</span>
+</div>
+<div class="flex flex-col gap-1 max-w-2xl">
+<h4 class="font-headline-sm text-headline-sm text-on-primary">
+              The NyayaGuide Non-Fabrication Guarantee
+            </h4>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+              Under our Open Judicial Architecture, no AI summary is exposed to a citizen without verifiable primary source grounding in the Official Gazette of India or India Code. Every rule citation can be tested before any High Court or Judicial Magistrate.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface-container transition-colors font-label-md text-label-md font-semibold shadow-sm" type="button">
+            Download JSON Verification Manifest
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low shadow-[0_-1px_8px_rgba(20,43,74,0.04)]"><div class="max-w-7xl mx-auto px-margin py-space-lg flex flex-col gap-space-md"><div class="p-space-md rounded-lg bg-surface-container-lowest flex items-start gap-space-md shadow-[0_1px_3px_rgba(20,43,74,0.04)]"><span class="material-symbols-outlined text-on-tertiary-container text-[20px] mt-0.5">gavel</span><div class="flex-1"><p class="font-statutory-body text-statutory-body text-on-surface"><span class="font-semibold text-primary">Statutory Disclaimer:</span> NyayaGuide provides legal information, statutory literacy assistance, and automated research synthesis. It does not constitute formal legal counsel, attorney-client privileged advice, or procedural advocacy. Consult an advocate enrolled with the Bar Council of India or state Bar Councils for formal court representation.</p></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-xs"><div class="flex items-center gap-space-sm font-label-sm text-label-sm text-on-surface-variant"><span>Official Gazette of India &amp; NALSA Public Reference</span><span>•</span><span class="font-citation-code text-citation-code">Art. 39A Access to Justice</span></div><div class="font-label-sm text-label-sm text-on-surface-variant">© 2024 NyayaGuide Civic-Tech Foundation. Open Public Digital Infrastructure.</div></div></div></footer></body></html>

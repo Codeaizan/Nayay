@@ -1,0 +1,15 @@
+flowchart TB
+N0["From process 2<br/>Eligible plan and records"]
+N1["3.1   Keep required IDs<br/>Add optional candidates"]
+N2["3.2   Choose order<br/>Default to required list"]
+N3["Ollama<br/>Optional internal service"]
+N4["3.3   Check model IDs<br/>Reject omissions or repeats"]
+N5["3.4   Resolve IDs<br/>Read localized summaries"]
+N6["To process 4<br/>Message and cited records"]
+N0 -->|Question, IDs and language| N1
+N1 -->|Numbered evidence| N2
+N2 -->|Question and titles| N3
+N3 -->|Proposed numbers| N4
+N4 -->|Valid order or fallback| N5
+N2 -->|Direct order if disabled or service fails| N5
+N5 -->|Localized result| N6

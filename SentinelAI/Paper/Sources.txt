@@ -1,0 +1,20 @@
+[1] Looking at Vehicles on the Road: A Survey of Vision-Based Vehicle Detection, Tracking, and Behavior Analysis | https://doi.org/10.1109/tits.2013.2266661
+[2] You Only Look Once: Unified, Real-Time Object Detection | https://doi.org/10.1109/cvpr.2016.91
+[3] Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks | https://doi.org/10.1109/tpami.2016.2577031
+[4] SSD: Single Shot MultiBox Detector | https://doi.org/10.1007/978-3-319-46448-0_2
+[5] Simple online and realtime tracking | https://doi.org/10.1109/icip.2016.7533003
+[6] Simple online and realtime tracking with a deep association metric | https://doi.org/10.1109/icip.2017.8296962
+[7] ByteTrack: Multi-object Tracking by Associating Every Detection Box | https://doi.org/10.1007/978-3-031-20047-2_1
+[8] Detection of motorcyclists without helmet in videos using convolutional neural network | https://doi.org/10.1109/ijcnn.2017.7966233
+[9] A Robust Real-Time Automatic License Plate Recognition Based on the YOLO Detector | https://doi.org/10.1109/ijcnn.2018.8489629
+[10] An End-to-End Trainable Neural Network for Image-Based Sequence Recognition and Its Application to Scene Text Recognition | https://doi.org/10.1109/tpami.2016.2646371
+[11] Anticipating Accidents in Dashcam Videos | https://doi.org/10.1007/978-3-319-54190-7_9
+[12] CADP: A Novel Dataset for CCTV Traffic Camera based Accident Analysis | https://doi.org/10.1109/avss.2018.8639160
+[13] A Systematic Review on Vision‐Based Traffic Density Estimation for Intelligent Transportation Systems | https://doi.org/10.1049/itr2.70038
+[14] YOLOv7: Trainable Bag-of-Freebies Sets New State-of-the-Art for Real-Time Object Detectors | https://doi.org/10.1109/cvpr52729.2023.00721
+[15] Deep Residual Learning for Image Recognition | https://doi.org/10.1109/cvpr.2016.90
+[16] MobileNetV2: Inverted Residuals and Linear Bottlenecks | https://doi.org/10.1109/cvpr.2018.00474
+[17] Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset | https://doi.org/10.1109/cvpr.2017.502
+[18] Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference | https://doi.org/10.1109/cvpr.2018.00286
+[19] Microsoft COCO: Common Objects in Context | https://doi.org/10.1007/978-3-319-10602-1_48
+[20] HOTA: A Higher Order Metric for Evaluating Multi-object Tracking | https://doi.org/10.1007/s11263-020-01375-2

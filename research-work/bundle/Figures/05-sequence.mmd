@@ -1,0 +1,32 @@
+sequenceDiagram
+ actor Reader
+ participant Web as React and Next.js
+ participant API as FastAPI and planner
+ participant DB as Chroma
+ participant LLM as Ollama
+ Reader->>Web: Question and language
+ Web->>API: POST /ask
+ API->>API: Normalize and check scope, dates and context
+ alt Missing context
+ API-->>Web: needs_context with missing fields
+ Web-->>Reader: Ask for details and resubmit
+ else Unsupported
+ API-->>Web: insufficient_evidence
+ Web-->>Reader: Explain coverage limit
+ else Eligible
+ API->>DB: Query restricted to plan IDs, date and jurisdiction
+ DB-->>API: At most four ranked IDs
+ alt No required hit
+ API-->>Web: insufficient_evidence
+ else Required hit
+ API->>API: Retain every mandatory ID
+ opt Model enabled
+ API->>LLM: Question and numbered titles
+ LLM-->>API: Proposed order or failure
+ API->>API: Validate or use required list
+ end
+ API->>API: Resolve localized records
+ API-->>Web: answered with sources and mode
+ end
+ Web-->>Reader: Present result
+ end

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline":"#74777e","surface-container-lowest":"#ffffff","on-primary":"#ffffff","primary-container":"#142b4a","on-tertiary-fixed":"#2a1800","on-surface-variant":"#44474e","secondary-fixed":"#9cf2e8","inverse-on-surface":"#eff1f4","surface-bright":"#f7f9fc","tertiary-fixed":"#ffddb6","secondary-fixed-dim":"#80d5cb","tertiary":"#221300","surface-dim":"#d8dadd","on-secondary-container":"#006f67","outline-variant":"#c4c6ce","surface-container":"#eceef1","primary":"#001632","primary-fixed":"#d5e3ff","on-primary-fixed-variant":"#324768","on-surface":"#191c1e","on-primary-fixed":"#021c3a","surface-container-highest":"#e0e3e6","tertiary-container":"#3e2500","on-error-container":"#93000a","inverse-primary":"#b2c7ee","on-tertiary-container":"#c6841d","error":"#ba1a1a","on-tertiary-fixed-variant":"#643f00","on-error":"#ffffff","surface-tint":"#4a5f81","surface":"#f7f9fc","on-secondary-fixed":"#00201d","on-primary-container":"#7d93b7","secondary":"#006a63","on-secondary-fixed-variant":"#00504a","background":"#f7f9fc","error-container":"#ffdad6","surface-variant":"#e0e3e6","inverse-surface":"#2d3133","surface-container-high":"#e6e8eb","on-background":"#191c1e","on-secondary":"#ffffff","on-tertiary":"#ffffff","tertiary-fixed-dim":"#ffb959","secondary-container":"#99efe5","primary-fixed-dim":"#b2c7ee","surface-container-low":"#f2f4f7"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-mobile":"1rem","space-md":"1rem","space-xl":"2rem","gutter-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-2xl":"3rem","gutter":"1.5rem","margin":"2.5rem"},fontFamily:{"body-lg":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-md":["Inter"],"citation-code":["JetBrains Mono"],"statutory-body":["\"Source Serif 4\""],"label-sm":["Inter"],"body-sm":["Inter"],"headline-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"]},fontSize:{"body-lg":["16px",{lineHeight:"26px",fontWeight:"400"}],"headline-md":["22px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["13px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"500"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.015em",fontWeight:"700"}],"body-md":["14px",{lineHeight:"22px",fontWeight:"400"}],"citation-code":["12px",{lineHeight:"16px",fontWeight:"500"}],"statutory-body":["15px",{lineHeight:"24px",letterSpacing:"0.01em",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.04em",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",letterSpacing:"-0.005em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.015em",fontWeight:"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(20,43,74,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm tracking-tight"><span class="material-symbols-outlined text-secondary text-[26px]">balance</span><span>Nyaya<span class="text-secondary">Guide</span></span></div><span class="hidden lg:inline-flex items-center px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-citation-code text-citation-code">CIVIC AI v2.4</span></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-secondary font-headline-sm"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="ask-nyayaguide" href="#">Ask NyayaGuide</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="browse-laws" href="#">Browse Laws</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a aria-current="page" class="transition-colors text-secondary font-headline-sm" data-path="guardrails-suite" href="#">AI Guardrails</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-secondary text-on-secondary hover:bg-secondary/90 transition-colors shadow-[0_1px_3px_rgba(20,43,74,0.06)]" href="tel:15100"><span class="material-symbols-outlined text-[18px]">call</span><span class="font-label-sm text-label-sm tracking-wide uppercase">NALSA Helpline 15100</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-64px)]"><div class="flex flex-col w-full">
+<section class="max-w-7xl mx-auto w-full px-margin py-space-xl flex flex-col gap-space-xl">
+<!-- Top Breadcrumb & Session Status Meta -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant flex-wrap">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+          Ask NyayaGuide
+        </a>
+<span class="text-outline-variant font-citation-code">/</span>
+<span class="font-citation-code text-citation-code text-primary font-semibold bg-surface-container-high px-space-xs py-0.5 rounded">
+          DOCKET #NYA-2025-5104
+        </span>
+<span class="text-outline-variant font-citation-code">/</span>
+<span class="text-secondary font-medium flex items-center gap-1">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+          Processing Statutory Query
+        </span>
+</div>
+<div class="flex items-center gap-space-sm font-citation-code text-citation-code text-on-surface-variant self-start md:self-auto">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-secondary-container/40 text-on-secondary-container">
+<span class="material-symbols-outlined text-[15px]">verified_user</span>
+          Constitutional Article 39A Pipeline
+        </span>
+<span class="text-outline-variant">•</span>
+<span class="font-semibold text-primary" id="sessionTimer">00:04.82s ELAPSED</span>
+</div>
+</div>
+<!-- Active Citizen Inquiry Surface -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-primary/5 rounded-full pointer-events-none blur-2xl"></div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-space-md relative">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[22px]">record_voice_over</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">
+                Citizen Submitted Inquiry
+              </span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-citation-code text-citation-code">
+                Origin: Citizen Web Node • Bengaluru
+              </span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-citation-code text-citation-code">
+                English (IN)
+              </span>
+</div>
+<p class="font-headline-sm text-headline-sm text-primary tracking-tight font-semibold">
+              “Can traffic police physically seize my original driving licence if I show it on DigiLocker or mParivahan app?”
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0 self-start">
+<button class="inline-flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-highest text-on-surface-variant font-label-md text-label-md transition-colors" id="cancelSearchBtn">
+<span class="material-symbols-outlined text-[16px] text-error">close</span>
+            Cancel Search
+          </button>
+<button class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors" id="expandDocketMeta">
+<span class="material-symbols-outlined text-[18px]">info</span>
+</button>
+</div>
+</div>
+<!-- Quick Classification Pills -->
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-1">Extracted Domain Tags:</span>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[13px] text-secondary">commute</span> Motor Vehicles Act 1988
+        </span>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[13px] text-secondary">verified</span> Information Technology Act 2000 §4
+        </span>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[13px] text-secondary">policy</span> Police Executive Discretion
+        </span>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded bg-surface-container text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[13px] text-secondary">folder_open</span> MoRTH Advisory Circ. 2018
+        </span>
+</div>
+</div>
+<!-- Main Asymmetric Workspace: Pipeline vs Telemetry Engine -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Qualitative Multi-Stage Pipeline (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">hub</span>
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-primary">Grounding Execution Sequence</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Three-tier deterministic verification (No predictive stochastic generation)</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded bg-secondary-fixed text-on-secondary-fixed font-citation-code text-citation-code font-bold">
+              STAGE 2 OF 3 ACTIVE
+            </span>
+</div>
+<!-- Vertical Timeline Stages -->
+<div class="flex flex-col relative pl-2">
+<!-- Continuous Track Indicator -->
+<div class="absolute left-[23px] top-6 bottom-8 w-0.5 bg-surface-container-highest"></div>
+<!-- STAGE 1: COMPLETED -->
+<div class="flex items-start gap-space-md relative pb-space-xl">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-sm z-10">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex-1 bg-surface-container-low/70 rounded-xl p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Stage 1</span>
+<span class="text-outline-variant font-citation-code">•</span>
+<h3 class="font-headline-sm text-headline-sm text-primary text-[16px] leading-[22px]">Understanding question</h3>
+</div>
+<span class="font-citation-code text-citation-code text-secondary font-semibold bg-surface-container px-space-xs py-0.5 rounded">
+                    COMPLETED • 420ms
+                  </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Deconstructed natural citizen language into strict jurisprudence entities and statutory references:
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs p-space-xs bg-surface-container-lowest rounded text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">label_important</span>
+<span>MVA 1988 §130 (Production of DL)</span>
+</div>
+<div class="flex items-center gap-space-xs p-space-xs bg-surface-container-lowest rounded text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">label_important</span>
+<span>IT Act 2000 §4 (Legal status of digital)</span>
+</div>
+<div class="flex items-center gap-space-xs p-space-xs bg-surface-container-lowest rounded text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">label_important</span>
+<span>CMVR 1989 Rule 139 (Digital display)</span>
+</div>
+<div class="flex items-center gap-space-xs p-space-xs bg-surface-container-lowest rounded text-primary font-citation-code text-citation-code">
+<span class="material-symbols-outlined text-[15px] text-secondary">label_important</span>
+<span>MVA §206(4) (Physical Seizure power)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- STAGE 2: ACTIVE / IN-FLIGHT -->
+<div class="flex items-start gap-space-md relative pb-space-xl">
+<!-- Pulsing custom Teal Indicator -->
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0 shadow-sm z-10 relative">
+<span class="w-3 h-3 rounded-full bg-secondary animate-ping absolute"></span>
+<span class="material-symbols-outlined text-[18px] text-secondary animate-spin">sync</span>
+</div>
+<div class="flex-1 bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Stage 2</span>
+<span class="text-outline-variant font-citation-code">•</span>
+<h3 class="font-headline-sm text-headline-sm text-primary text-[16px] leading-[22px]">Searching legal sources</h3>
+</div>
+<span class="font-citation-code text-citation-code text-secondary font-semibold bg-secondary-container/50 px-space-xs py-0.5 rounded flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    IN-FLIGHT
+                  </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+                  Executing verified cryptographic retrievals across institutional repositories. Awaiting final response packet from India Code Gazette parser.
+                </p>
+<!-- Repositories Grid Status -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between p-space-sm rounded bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">account_balance</span>
+<span class="font-body-sm text-body-sm font-medium text-primary">India Code Statutory Archive (Legislation.gov.in)</span>
+</div>
+<span class="font-citation-code text-citation-code text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">done</span> Synced
+                    </span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">directions_car</span>
+<span class="font-body-sm text-body-sm font-medium text-primary">MoRTH Central Motor Vehicles Rules (CMVR) 1989</span>
+</div>
+<span class="font-citation-code text-citation-code text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">done</span> Synced
+                    </span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded bg-secondary-container/20">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary animate-pulse text-[18px]">newspaper</span>
+<span class="font-body-sm text-body-sm font-medium text-primary">Official e-Gazette Gazette Notification GSR 1081(E)</span>
+</div>
+<span class="font-citation-code text-citation-code text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] animate-spin">refresh</span> Reading §Rule 139...
+                    </span>
+</div>
+</div>
+<!-- Animated Sub-Telemetry Meter (Non-percentual, strictly packet-oriented) -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex justify-between font-citation-code text-citation-code text-on-surface-variant">
+<span>Grounding Sources Queried</span>
+<span class="text-primary font-semibold">3 of 4 official feeds parsed</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full w-3/4 transition-all duration-700"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- STAGE 3: PENDING / NEXT -->
+<div class="flex items-start gap-space-md relative">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-outline flex items-center justify-center shrink-0 z-10">
+<span class="material-symbols-outlined text-[18px]">pending</span>
+</div>
+<div class="flex-1 bg-surface-container-low/40 rounded-xl p-space-md flex flex-col gap-space-xs opacity-75">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-outline">Stage 3</span>
+<span class="text-outline-variant font-citation-code">•</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[16px] leading-[22px]">Preparing plain-language civic summary</h3>
+</div>
+<span class="font-citation-code text-citation-code text-outline font-semibold bg-surface-container px-space-xs py-0.5 rounded">
+                    QUEUED
+                  </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Awaiting Gazette ingestion to reconcile Section 4 of IT Act 2000 against Section 206(4) impoundment conditions (e.g. drunken driving, high-speed evasion) before generating final bilingual layperson advisory.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Responsible AI Architectural Safeguards Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-start gap-space-md">
+<div class="p-space-sm rounded-lg bg-surface-container text-on-tertiary-container shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">format_image_left</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h4 class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">
+              Responsible AI Grounding Guarantees
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              NyayaGuide synthesizes responses <strong class="text-on-surface font-semibold">exclusively from enacted statutes and verified official gazettes</strong>. We do not generate judicial answers from unverified internet blogs, predictive probabilities, or forum discussions. If an exact match cannot be grounded, the system defaults to safe statutory disclaimers.
+            </p>
+</div>
+</div>
+</div>
+<!-- Right Column: Live Telemetry Terminal & Grounded Excerpt Previews (5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- Live Telemetry Card -->
+<div class="bg-primary text-on-primary rounded-xl p-space-md shadow-md flex flex-col gap-space-sm overflow-hidden">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">terminal</span>
+<span class="font-citation-code text-citation-code text-secondary-fixed font-semibold tracking-wider uppercase">
+                Live Grounding Telemetry Log
+              </span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+<span class="font-citation-code text-[10px] text-primary-fixed uppercase">STREAMING</span>
+</div>
+</div>
+<!-- Terminal Content Box -->
+<div class="bg-tertiary text-on-tertiary p-space-sm rounded-lg font-citation-code text-citation-code h-60 overflow-y-auto flex flex-col gap-1.5 leading-relaxed selection:bg-secondary" id="telemetryLogBox">
+<div class="text-outline-variant">[00:00.02] INITIATE: Query vectorization for session #NYA-2025-5104</div>
+<div class="text-on-primary-fixed">[00:00.38] PARSE_PASS: Extracted entities: [MVA_1988, DigiLocker, CMVR_Rule139]</div>
+<div class="text-secondary-fixed">[00:01.12] REPO_CONNECT: India Code API (Endpoint ID: LEG-IND-01) OK (200)</div>
+<div class="text-on-primary">[00:01.89] QUERY: Fetching §130 Motor Vehicles Act, 1988 (Duty to produce licence)</div>
+<div class="text-secondary-fixed">[00:02.40] REPO_CONNECT: MoRTH Digital Repository OK (200)</div>
+<div class="text-on-tertiary-fixed-variant bg-tertiary-container/80 px-1 py-0.5 rounded text-tertiary-fixed">[00:02.94] CIRCULAR_MATCH: Circular No. RT-11036/64/2017-MVL dated 08.08.2018 retrieved</div>
+<div class="text-on-primary">[00:03.22] QUERY: Validating IT Act 2000 §4 (Electronic form deemed original)</div>
+<div class="text-secondary-fixed">[00:03.95] EXCEPTION_ANALYSIS: Evaluating MVA §206(4) police physical impound provisions...</div>
+<div class="text-secondary-fixed-dim font-bold flex items-center gap-1">
+<span class="inline-block animate-pulse">▶</span>
+<span>[00:04.70] RUNNING: Cross-referencing GSR 1081(E) digital inspection compliance...</span>
+</div>
+</div>
+<!-- Terminal Footer Metrics -->
+<div class="flex items-center justify-between text-[11px] font-citation-code text-on-primary-container pt-space-xs">
+<span>Payload: 42.8 KB</span>
+<span>Latency: 48ms</span>
+<button class="text-secondary-fixed hover:underline flex items-center gap-0.5" id="viewFullLogsBtn">
+<span>View Full Diagnostic Docket</span>
+<span class="material-symbols-outlined text-[12px]">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- In-Flight Candidate Statutory Extracts Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-primary text-[16px] leading-[22px] flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">menu_book</span>
+              Matched Statutory Provisions
+            </h3>
+<span class="font-citation-code text-citation-code text-on-surface-variant bg-surface-container px-space-xs py-0.5 rounded">
+              2 Cited
+            </span>
+</div>
+<!-- Statutory Snippet 1 -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-xs border-l-4 border-on-tertiary-container">
+<div class="flex items-center justify-between font-citation-code text-citation-code">
+<span class="font-bold text-primary">RULE 139, CMVR (AMENDED 2020)</span>
+<span class="text-secondary font-medium">Valid Electronic Proof</span>
+</div>
+<p class="font-statutory-body text-statutory-body text-on-surface italic">
+              “The driver or conductor may produce the certificate of registration, insurance, fitness, and permit, the driving licence... in physical or electronic form through the IT platform.”
+            </p>
+<div class="flex items-center justify-between text-on-surface-variant font-citation-code text-[11px] pt-1">
+<span>Gazette G.S.R. 575(E)</span>
+<span class="text-secondary font-semibold">Equal to Physical Original</span>
+</div>
+</div>
+<!-- Statutory Snippet 2: Exception Case -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-xs border-l-4 border-outline">
+<div class="flex items-center justify-between font-citation-code text-citation-code">
+<span class="font-bold text-primary">MVA 1988 §206(4) EXCEPTION</span>
+<span class="text-error font-medium">Seizure Qualifier</span>
+</div>
+<p class="font-statutory-body text-statutory-body text-on-surface italic">
+              “A police officer or other authorized person may impound the licence if there is reason to believe the driver has committed specified serious offences (drink-and-drive, red light evasion, rash driving)...”
+            </p>
+<div class="flex items-center justify-between text-on-surface-variant font-citation-code text-[11px] pt-1">
+<span>Section 206 Sub-clause (4)</span>
+<span class="text-on-surface font-semibold">Electronic e-Challan endorsement required</span>
+</div>
+</div>
+<!-- Bottom Micro Visual: Retrieval Latency Confidence Sparkline -->
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase">Determinism Index</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Direct codified match: High</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<!-- Visual Bar Mini-Chart (inline svg, strictly under 1KB) -->
+<svg class="text-secondary overflow-visible" fill="none" height="24" viewbox="0 0 84 24" width="84">
+<rect fill="currentColor" height="10" opacity="0.3" rx="2" width="8" x="0" y="14"></rect>
+<rect fill="currentColor" height="14" opacity="0.4" rx="2" width="8" x="12" y="10"></rect>
+<rect fill="currentColor" height="18" opacity="0.6" rx="2" width="8" x="24" y="6"></rect>
+<rect fill="currentColor" height="16" opacity="0.5" rx="2" width="8" x="36" y="8"></rect>
+<rect fill="currentColor" height="20" opacity="0.8" rx="2" width="8" x="48" y="4"></rect>
+<rect fill="currentColor" height="22" opacity="0.9" rx="2" width="8" x="60" y="2"></rect>
+<rect fill="currentColor" height="24" rx="2" width="8" x="72" y="0"></rect>
+</svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Supplementary Real-World Legal Context Banner -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">help_center</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary text-[15px] leading-[20px]">Experiencing an immediate roadside spot challenge?</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">The MoRTH Advisory circular specifies that showing your Driving Licence on DigiLocker / mParivahan has the same legal force as physical documents under Section 4 of the IT Act, 2000.</span>
+</div>
+</div>
+<a class="shrink-0 px-space-md py-2 rounded-lg bg-surface-container-highest hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors flex items-center gap-1.5" href="tel:15100">
+<span class="material-symbols-outlined text-[16px] text-secondary">support_agent</span>
+<span>Instant DLSA Advisory Helpline</span>
+</a>
+</div>
+</section>
+<!-- Telemetry Simulation & Interactivity Script -->
+<script>
+    (function initGroundingTelemetry() {
+      const logBox = document.getElementById('telemetryLogBox');
+      const timerElement = document.getElementById('sessionTimer');
+      const cancelBtn = document.getElementById('cancelSearchBtn');
+      
+      let seconds = 4.82;
+      const startTime = performance.now();
+
+      // Realistic timer ticker
+      const timerInterval = setInterval(() => {
+        const elapsed = (performance.now() - startTime) / 1000 + 4.82;
+        const mins = Math.floor(elapsed / 60);
+        const secs = (elapsed % 60).toFixed(2);
+        if (timerElement) {
+          timerElement.textContent = `0${mins}:${secs < 10 ? '0' : ''}${secs}s ELAPSED`;
+        }
+      }, 90);
+
+      // Micro log streaming addition
+      const extraLogs = [
+        { time: '00:05.18', tag: 'REPO_PARSE', text: 'MoRTH Advisory Circular RT-11036/64/2017 text extracted without errors', color: 'text-secondary-fixed' },
+        { time: '00:05.62', tag: 'CROSS_REF', text: 'Rule 139 CMVR compliance status: VALID_EQUIVALENCE confirmed', color: 'text-on-primary' },
+        { time: '00:06.14', tag: 'GATEWAY_OK', text: 'Digital vault cryptographic hash verified against Gazette G.S.R. 1081(E)', color: 'text-secondary-fixed-dim' },
+        { time: '00:06.90', tag: 'STAGE_3_TRANSITION', text: 'Beginning synthesis: plain language citizen rights breakdown...', color: 'text-tertiary-fixed' }
+      ];
+
+      let logIndex = 0;
+      const logInterval = setInterval(() => {
+        if (logIndex < extraLogs.length && logBox) {
+          const item = extraLogs[logIndex];
+          const div = document.createElement('div');
+          div.className = item.color;
+          div.innerHTML = `<span class="opacity-75">[${item.time}]</span> ${item.text}`;
+          logBox.appendChild(div);
+          logBox.scrollTop = logBox.scrollHeight;
+          logIndex++;
+        } else {
+          clearInterval(logInterval);
+        }
+      }, 1600);
+
+      if (cancelBtn) {
+        cancelBtn.addEventListener('click', () => {
+          if (confirm('Cancel active statutory retrieval for Docket #NYA-2025-5104?')) {
+            window.location.hash = '#ask-nyayaguide';
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low shadow-[0_-1px_6px_rgba(20,43,74,0.02)] mt-space-2xl"><div class="max-w-7xl mx-auto px-margin py-space-xl flex flex-col gap-space-lg"><div class="p-space-md rounded-xl bg-surface-container border-l-4 border-on-tertiary-container flex items-start gap-space-md"><span class="material-symbols-outlined text-on-tertiary-container shrink-0 text-[20px] mt-0.5">shield</span><div class="flex flex-col gap-space-xs"><p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-wider font-semibold">Statutory Disclosure &amp; BCI Compliance</p><p class="font-body-sm text-body-sm text-on-surface-variant">NyayaGuide is an automated civic-technology legal literacy tool, engineered to explain Indian statutory frameworks in plain language. Under the Advocates Act, 1961 and the Bar Council of India Rules, this platform strictly provides general legal information and procedural literacy; it does not constitute legal counsel, formal attorney-client representation, or judicial advice. For legal grievances, consult an enrolled advocate or contact your nearest District Legal Services Authority (DLSA) via the National Legal Services Authority (NALSA) emergency helpline 15100.</p></div></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-md pt-space-md text-on-surface-variant font-body-sm text-body-sm"><div class="flex flex-wrap items-center gap-space-md font-citation-code text-citation-code"><span class="text-primary font-semibold">NyayaGuide Open Civic Infrastructure</span><span>•</span><span>Constitution of India</span><span>•</span><span>Bharatiya Nyaya Sanhita (BNS)</span><span>•</span><span>NALSA Partner Node</span></div><div class="flex items-center gap-space-lg font-label-sm text-label-sm"><a class="hover:text-on-surface transition-colors" href="#">Civic Data Policy</a><a class="hover:text-on-surface transition-colors" href="#">Ethical Guardrails</a><a class="hover:text-on-surface transition-colors" href="#">Grievance Redressal</a></div></div><div class="text-center md:text-left font-body-sm text-body-sm text-outline-variant">© 2024 NyayaGuide Initiative. Empowering citizens under Article 39A of the Constitution of India. All rights reserved.</div></div></footer></body></html>

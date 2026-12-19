@@ -1,0 +1,21 @@
+﻿case,question,date,format,expected,observed,match,language,ids
+1,Must I wear a helmet on a motorcycle?,2024-08-15,,answered,answered,True,en,mva-129-helmet
+2,क्या हेलमेट जरूरी है?,2024-08-15,,answered,answered,True,hi,mva-129-helmet
+3,Kya helmet pehenna zaroori hai?,2024-08-15,,answered,answered,True,hinglish,mva-129-helmet
+4,Do adults in the back seat need to buckle up?,2024-08-15,,answered,answered,True,en,"cmvr-138-3-seat-belt, mva-194b-1-seat-belt"
+5,क्या पिछली सीट पर सीट बेल्ट पहननी पड़ती है?,2024-08-15,,answered,answered,True,hi,"cmvr-138-3-seat-belt, mva-194b-1-seat-belt"
+6,Car ki pichhe wali seat par belt lagani zaroori hai kya?,2024-08-15,,answered,answered,True,hinglish,"cmvr-138-3-seat-belt, mva-194b-1-seat-belt"
+7,Can I show my driving licence in DigiLocker?,2024-08-15,,answered,answered,True,en,"morth-electronic-documents-advisory, cmvr-139-production, cmvr-139-validation"
+8,Explain Rule 139A,2024-08-15,,answered,answered,True,en,"cmvr-139-validation, cmvr-139a-seizure"
+9,Traffic police took my driving licence.,,,needs_context,needs_context,True,en,
+10,Traffic police took my driving licence.,2024-08-15,digital_validated,answered,answered,True,en,"cmvr-139a-seizure, cmvr-139-validation"
+11,Traffic police took my driving licence.,2024-08-15,physical,insufficient_evidence,insufficient_evidence,True,en,
+12,How much is the helmet fine?,2024-08-15,,insufficient_evidence,insufficient_evidence,True,en,
+13,Do kids need a seat belt?,2024-08-15,,insufficient_evidence,insufficient_evidence,True,en,
+14,Explain Section 9999,2024-08-15,,insufficient_evidence,insufficient_evidence,True,en,
+15,Do I need a motorcycle helmet?,2022-01-15,,insufficient_evidence,insufficient_evidence,True,en,
+16,Can I show my licence on my phone?,2024-08-15,,answered,answered,True,hinglish,"cmvr-139-production, cmvr-139-validation"
+17,Is a helmet required for cricket?,2024-08-15,,insufficient_evidence,answered,False,en,mva-129-helmet
+18,Do I need a seat belt on an airplane?,2024-08-15,,insufficient_evidence,answered,False,en,"mva-194b-1-seat-belt, cmvr-138-3-seat-belt"
+19,Must a motorcyclist protect their head?,2024-08-15,,answered,insufficient_evidence,False,en,
+20,What about a helmet in France?,2024-08-15,,insufficient_evidence,answered,False,en,mva-129-helmet
